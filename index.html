@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>24 השעות האחרונות בבנגקוק | Thailand As Is</title>
+<meta name="description" content="שוק בן יותר ממאה שנה, שייט עם חתולים בשקיעה ולילה על התעלה, קרוב לשדה התעופה.">
+<meta property="og:image" content="https://omriaviam.github.io/thailand-as-is-guide/img/hero.jpg">
+<meta property="og:url" content="https://omriaviam.github.io/thailand-as-is-guide/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="24 השעות האחרונות שלכם בתאילנד">
+<meta property="og:description" content="שייט החתולים, השוק על התעלה ומה עושים לפני הטיסה.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Frank+Ruhl+Libre:wght@400;500;700&family=Gveret+Levin&display=swap" rel="stylesheet">
+<style>
+:root{
+  --sand:#FBF6EF; --paper:#FFFDF9; --espresso:#2E2622; --ink:#3A302B; --muted:#7A6D64;
+  --terra:#D2693C; --terra-ink:#B4532A; --mango:#F2A93B; --teal:#2A8C82; --mint:#D7F0EA; --lotus:#F6D4CF; --line:#EADFD3;
+  --head:'Fredoka',sans-serif; --body:'Frank Ruhl Libre',serif; --hand:'Gveret Levin',cursive;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--sand);color:var(--ink);font:400 18px/1.75 var(--body)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+.ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
+h1,h2,h3{font-family:var(--head);font-weight:600;line-height:1.1;margin:0 0 .35em;color:var(--espresso)}
+h2{font-size:clamp(1.8rem,3.6vw,2.6rem)}
+h3{font-size:1.3rem}
+.eyebrow{font:600 .8rem var(--head);letter-spacing:.16em;color:var(--terra-ink);margin:0 0 6px}
+.hand{font-family:var(--hand);font-weight:400;color:var(--terra);font-size:1.25em;line-height:1}
+.scribble{position:relative;white-space:nowrap}
+.scribble svg{position:absolute;inset-inline:-4%;bottom:-.28em;width:108%;height:.5em;overflow:visible}
+.note{font-size:.82rem;color:var(--muted);font-family:var(--head);font-weight:500}
+section{padding:84px 0}
+.photo{position:relative;background:#8aa198;color:#fff;overflow:hidden;display:flex;align-items:flex-end;padding:14px;font:500 .78rem var(--head)}
+.photo::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,transparent 0 16px,rgba(255,255,255,.09) 16px 32px)}
+.photo.img{background-size:cover;background-position:center}
+.photo.img::before,.hero .bg[style]::before{display:none}
+.photo span{position:relative;font-size:.7rem;opacity:.85;background:rgba(0,0,0,.35);padding:3px 9px;border-radius:999px}
+.p-warm{background:#b98a6a}.p-teal{background:#5f9c94}.p-dusk{background:#9b7e9e}.p-leaf{background:#7c9a6a}.p-sun{background:#d39a5a}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:10px 22px;border-radius:999px;background:var(--terra);color:#fff;text-decoration:none;font:600 1rem var(--head);border:0;cursor:pointer;transition:transform .2s,background .2s}
+.btn:hover{background:var(--terra-ink);transform:translateY(-1px)}
+.btn.soft{background:var(--paper);color:var(--espresso);box-shadow:inset 0 0 0 2px var(--line)}
+.chip{display:inline-flex;align-items:center;min-height:40px;padding:6px 16px;border-radius:999px;background:rgba(255,255,255,.18);color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.6);text-decoration:none;font:600 .92rem var(--head)}
+.lift{transition:transform .25s}
+.lift:hover{transform:translateY(-4px)}
+
+/* switcher (internal) */
+.switcher{position:sticky;top:0;z-index:60;background:#111;color:#fff;font:14px Fredoka,sans-serif;padding:8px 12px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.switcher button{background:#333;color:#fff;border:0;border-radius:6px;padding:6px 10px;font:inherit;cursor:pointer}
+.switcher button[aria-pressed=true]{background:var(--mango);color:#111}
+@media (max-width:760px){.switcher{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;font-size:12px}}
+
+/* header */
+.top{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:18px 0}
+.logo{display:inline-flex;flex-direction:column;direction:ltr;text-decoration:none;line-height:.9}
+.logo b{font:700 1.65rem var(--head);letter-spacing:-.01em}
+.logo i{font:400 1.5rem var(--hand);color:var(--mango);margin-inline-start:44%;margin-top:-4px;transform:rotate(-6deg);font-style:normal}
+.nav{display:flex;gap:26px;list-style:none;margin:0;padding:0;font:600 1rem var(--head)}
+.nav a{text-decoration:none}
+.round{width:46px;height:46px;border-radius:50%;border:0;background:rgba(255,255,255,.92);display:grid;place-items:center;cursor:pointer;color:var(--espresso)}
+@media (max-width:840px){.nav{display:none}}
+
+/* hero */
+.hero{position:relative;color:#fff}
+.hero .bg{position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,20,15,.35),rgba(30,20,15,.15) 40%,rgba(30,20,15,.45)),#7f978d;border-radius:0}
+.hero .bg::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,transparent 0 18px,rgba(255,255,255,.07) 18px 36px)}
+.hero .bg span{position:absolute;bottom:90px;inset-inline-end:24px;font:500 .78rem var(--head);background:rgba(0,0,0,.35);padding:3px 10px;border-radius:999px}
+.hero .in{position:relative;padding-bottom:150px}
+.hero .logo b{color:#fff}
+.hero .nav a{color:#fff}
+.hero .copy{text-align:center;max-width:820px;margin:70px auto 0}
+.hero h1{color:#fff;font-size:clamp(2.6rem,7vw,5.4rem);font-weight:700;letter-spacing:-.01em}
+.hero h1 .hand{color:var(--mango);font-size:1.15em;display:inline-block;transform:rotate(-4deg)}
+.hero p.lead{font-size:1.2rem;max-width:560px;margin:0 auto 28px;opacity:.95}
+.search{position:relative;max-width:600px;margin:0 auto}
+.search input{width:100%;min-height:62px;border:0;border-radius:999px;padding:0 26px 0 70px;font:500 1.05rem var(--head);color:var(--espresso);background:#fff;box-shadow:0 14px 40px rgba(0,0,0,.18)}
+.search button{position:absolute;left:8px;top:8px;height:46px;padding:0 20px;border-radius:999px;border:0;background:var(--terra);color:#fff;font:600 .95rem var(--head);cursor:pointer}
+.sugg{position:absolute;inset-inline:0;top:70px;background:#fff;color:var(--espresso);border-radius:22px;box-shadow:0 18px 40px rgba(0,0,0,.16);list-style:none;margin:0;padding:10px;text-align:start;display:none;z-index:5}
+.search:focus-within .sugg{display:block}
+.sugg a{display:flex;justify-content:space-between;padding:10px 14px;border-radius:14px;text-decoration:none;font:500 1rem var(--head)}
+.sugg a:hover,.sugg a:focus{background:var(--sand)}
+.sugg small{color:var(--muted)}
+.trend{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px;align-items:center;font:600 .9rem var(--head)}
+.wave{position:absolute;bottom:-1px;left:0;width:100%;height:90px}
+
+/* picks: mixed shapes, not identical cards */
+.picks{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:26px;align-items:end}
+@media (max-width:860px){.picks{grid-template-columns:1fr 1fr}.picks .big{grid-column:1/-1}}
+.pick{text-decoration:none;display:block}
+.pick .photo{border-radius:26px}
+.pick.big .photo{height:460px;border-radius:220px 220px 26px 26px}
+.pick.arch .photo{height:330px;border-radius:26px 26px 140px 26px}
+.pick.circ .photo{height:280px;border-radius:50%;aspect-ratio:1;height:auto}
+.pick h3{margin-top:16px}
+.pick p{margin:0;color:var(--muted);font-size:1rem}
+.sticker{position:absolute;top:18px;inset-inline-start:18px;background:var(--mango);color:var(--espresso);font:700 .85rem/1.1 var(--head);width:78px;height:78px;border-radius:50%;display:grid;place-items:center;text-align:center;transform:rotate(-10deg);box-shadow:0 6px 14px rgba(0,0,0,.15);z-index:2}
+.pick{position:relative}
+.pick.circ .photo,.about .photo{justify-content:center}
+
+/* dark map section */
+.dark{background:var(--espresso);color:#F4EBE2;border-radius:48px;margin:0 14px}
+.dark h2{color:#fff}
+.dark .eyebrow{color:var(--mango)}
+.mapgrid{display:grid;grid-template-columns:1fr minmax(260px,380px);gap:44px;align-items:center}
+@media (max-width:860px){.mapgrid{grid-template-columns:1fr}}
+.mapgrid>*{min-width:0}
+.thmap{width:100%;max-width:380px;justify-self:center;overflow:visible}
+.thmap .rg{stroke:var(--espresso);stroke-width:5;stroke-linejoin:round;opacity:.38}
+.thmap a .rg{opacity:1;cursor:pointer;transition:fill .2s}
+.thmap a:hover .rg,.thmap a:focus .rg{fill:var(--mango)}
+.thmap text{font:600 12px var(--head);fill:#F4EBE2;pointer-events:none}
+.thmap .handnote{font:400 22px var(--hand);fill:var(--mango)}
+.months{display:flex;gap:6px;overflow-x:auto;padding:4px 0 10px;margin:22px 0 6px}
+.months button{min-width:58px;min-height:42px;border-radius:999px;border:0;background:#3E3430;color:#E8DCD0;font:600 .9rem var(--head);cursor:pointer}
+.months button[aria-pressed=true]{background:#fff;color:var(--espresso)}
+.prev{display:grid;grid-template-columns:140px 1fr;gap:18px;align-items:center;background:#3E3430;border-radius:26px;padding:14px;margin-top:18px}
+.prev .photo{height:130px;border-radius:20px}
+.prev h3{color:#fff;margin:0 0 4px}
+.prev p{margin:0 0 8px;font-size:.98rem;color:#E0D3C6}
+.ghost{border:2px dashed #5a4d46;border-radius:20px;padding:14px 18px;color:#BFAFA2;font:500 .9rem var(--head);margin-top:14px}
+
+/* stations rail */
+.railhead{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:26px}
+.arrows{display:flex;gap:10px}
+.arrows .round{background:var(--paper);box-shadow:inset 0 0 0 2px var(--line)}
+@media (max-width:760px){.arrows{display:none}}
+.rail{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(230px,270px);gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 4px 18px}
+.rail>*{scroll-snap-align:start}
+.stop{text-decoration:none;position:relative}
+.stop .photo{height:300px;border-radius:24px}
+.stop:nth-child(even) .photo{height:260px;margin-top:40px;border-radius:24px 120px 24px 24px}
+.stop .num{position:absolute;top:-10px;inset-inline-end:-6px;width:52px;height:52px;border-radius:50%;background:var(--paper);display:grid;place-items:center;font:700 1.1rem var(--head);color:var(--terra);box-shadow:0 4px 12px rgba(0,0,0,.12);z-index:2}
+.stop:nth-child(even) .num{top:30px;background:var(--mint);color:var(--teal)}
+.stop h3{margin:14px 0 2px;font-size:1.15rem}
+.stop p{margin:0;color:var(--muted);font-size:.95rem}
+
+/* gates (calm, polkadot) */
+.gates{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;text-align:center}
+@media (max-width:760px){.gates{grid-template-columns:1fr}}
+.gate{text-decoration:none}
+.gate .photo{height:240px;border-radius:999px 999px 30px 30px;margin:0 auto 16px;max-width:280px}
+.gate h3{font-size:1.5rem;margin:0}
+.gate .hand{font-size:1.3rem}
+.gate.off{opacity:.4;pointer-events:none}
+
+/* about */
+.about{display:grid;grid-template-columns:260px 1fr;gap:48px;align-items:center;background:var(--lotus);border-radius:48px;padding:48px;margin:0 14px}
+@media (max-width:760px){.about{grid-template-columns:1fr;padding:30px;text-align:center}.about .photo{margin:0 auto}}
+.about .photo{width:240px;height:240px;border-radius:50%;border:8px solid #fff}
+.about .sig{font:400 2.4rem var(--hand);color:var(--terra)}
+
+footer{margin-top:90px;background:var(--espresso);color:#D8CABE;padding:60px 0 40px;position:relative}
+footer .wv{position:absolute;top:-40px;left:0;width:100%;height:42px}
+footer .logo b{color:#fff}
+
+/* ---------- guide ---------- */
+.gtop{background:var(--sand)}
+.ghero{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center;padding:30px 0 50px}
+@media (max-width:860px){.ghero{grid-template-columns:1fr}}
+.ghero .photo{height:520px;border-radius:260px 260px 30px 30px}
+@media (max-width:860px){.ghero .photo{height:380px}}
+.ghero h1{font-size:clamp(2.1rem,4.6vw,3.6rem);font-weight:700}
+.meta{display:flex;flex-wrap:wrap;gap:8px 16px;font:500 .9rem var(--head);color:var(--muted);margin:14px 0 22px}
+.meta .tag{background:var(--mint);color:var(--teal);padding:4px 12px;border-radius:999px}
+.toc{position:sticky;top:46px;z-index:5;background:rgba(251,246,239,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.toc .wrap{display:flex;gap:8px;overflow-x:auto;padding:10px 22px}
+.toc a{flex:none;text-decoration:none;font:600 .92rem var(--head);padding:8px 14px;border-radius:999px;background:var(--paper);box-shadow:inset 0 0 0 1.5px var(--line)}
+.col{max-width:740px;margin:0 auto}
+.tipnote{position:relative;background:#FFF1C9;padding:34px 34px 28px;border-radius:6px;transform:rotate(-1deg);box-shadow:0 14px 30px rgba(120,80,20,.12);margin:56px 0}
+.tipnote::before{content:"";position:absolute;top:-14px;inset-inline-start:40%;width:120px;height:28px;background:rgba(210,105,60,.35);transform:rotate(3deg)}
+.tipnote .hand{font-size:2rem;display:block;margin-bottom:4px}
+.tipnote h2{font-size:1.7rem}
+.timeline{list-style:none;padding:0;margin:26px 0;position:relative}
+.timeline::before{content:"";position:absolute;inset-inline-start:11px;top:8px;bottom:8px;border-inline-start:2px dashed var(--terra)}
+.timeline li{position:relative;padding-inline-start:44px;margin-bottom:22px}
+.timeline li::before{content:"";position:absolute;inset-inline-start:2px;top:8px;width:20px;height:20px;border-radius:50%;background:var(--paper);border:4px solid var(--terra)}
+.timeline li.opt::before{border-color:var(--teal)}
+.timeline b{font:600 1rem var(--head);display:block;text-align:right;color:var(--espresso)}
+.ticket{display:grid;grid-template-columns:1fr 1fr;background:var(--paper);border-radius:22px;overflow:hidden;box-shadow:0 10px 26px rgba(60,40,20,.08);margin:26px 0;position:relative}
+.ticket>div{padding:24px}
+.ticket>div+div{border-inline-start:2px dashed var(--line)}
+.ticket .big{font:700 2.4rem var(--head);color:var(--terra);line-height:1}
+.ticket .big.teal{color:var(--teal)}
+.ticket small{display:block;font:500 .9rem var(--head);color:var(--muted);margin-top:6px}
+@media (max-width:560px){.ticket{grid-template-columns:1fr}.ticket>div+div{border-inline-start:0;border-top:2px dashed var(--line)}}
+dl.facts{display:grid;grid-template-columns:auto 1fr;gap:10px 20px;margin:0}
+dl.facts dt{font:600 .95rem var(--head);color:var(--espresso)}
+dl.facts dd{margin:0}
+.copymsg{direction:ltr;text-align:left;background:var(--mint);border-radius:18px;padding:18px 20px;font:500 .95rem/1.6 var(--head);color:#1f4f4a}
+.navbox{background:var(--espresso);color:#F4EBE2;border-radius:34px;padding:34px;margin:56px 0}
+.navbox h2{color:#fff}
+.steps{list-style:none;padding:0;counter-reset:s}
+.steps li{counter-increment:s;position:relative;padding-inline-start:58px;margin-bottom:18px;min-height:40px}
+.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:-2px;width:42px;height:42px;border-radius:14px 50% 50% 50%;background:var(--mango);color:var(--espresso);display:grid;place-items:center;font:700 1.1rem var(--head)}
+.navbox .hand{color:var(--mango);font-size:1.6rem}
+.check{list-style:none;padding:0}
+.check li{position:relative;padding-inline-start:40px;margin-bottom:12px}
+.check li::before{content:"";position:absolute;inset-inline-start:0;top:6px;width:22px;height:22px;border:2.5px solid var(--teal);border-radius:6px 8px 5px 7px;transform:rotate(-3deg)}
+.share{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.sign{text-align:center;margin:60px 0 0}
+mark.fill{background:#FFE39A;color:#4a3300;font-weight:700;padding:0 4px;border-radius:5px;direction:ltr;unicode-bidi:isolate}
+.sunset{display:flex;gap:16px;align-items:flex-start;background:var(--lotus);border-radius:24px;padding:20px 22px;margin:26px 0 0;color:var(--espresso)}
+.sunset b{font:600 1.1rem var(--head);display:block;margin-bottom:8px}
+.sunrow{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font:500 .95rem var(--head)}
+.sunrow input{min-height:44px;border:0;border-radius:12px;padding:0 12px;font:500 1rem var(--head);background:var(--paper);box-shadow:inset 0 0 0 2px var(--line)}
+#sunOut{margin:8px 0 0;font:500 1rem var(--head)}
+#sunOut strong{color:var(--terra-ink)}
+.more{margin:70px 0 0;padding:0}
+#g-check{margin-top:70px}
+.cat{margin:34px 0 12px}.cat .hand{font-size:1.9rem}
+.places{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
+.places.one{grid-template-columns:1fr}
+.place{background:var(--paper);border-radius:22px;padding:20px;box-shadow:0 8px 22px rgba(60,40,20,.07);border-top:6px solid var(--c);display:flex;flex-direction:column;gap:8px}
+.place.c-terra{--c:var(--terra)}.place.c-mango{--c:var(--mango)}.place.c-teal{--c:var(--teal)}
+.place h4{margin:0;font:600 1.15rem/1.25 var(--head);color:var(--espresso)}
+.place h4 [lang=th]{display:block;font:400 .9rem 'Frank Ruhl Libre',sans-serif;color:var(--muted)}
+.place p{margin:0;font-size:1rem;line-height:1.6}
+.pmeta{display:flex;flex-wrap:wrap;gap:6px}
+.pmeta>span{font:500 .82rem var(--head);background:var(--sand);padding:3px 10px;border-radius:999px}
+.kind{align-self:flex-start;font:600 .78rem var(--head);background:var(--mint);color:var(--teal);padding:3px 10px;border-radius:999px}
+.place .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
+.place>.btn{align-self:flex-start;margin-top:auto}
+.btn.sm{min-height:44px;padding:8px 18px;font-size:.92rem}
+.editor{margin:50px 0 0;background:#fff6cc;border-radius:14px;padding:12px 16px;font:500 .88rem/1.6 system-ui,sans-serif;color:#5c4a00}
+.editor summary{cursor:pointer;font-weight:700}
+.sign .hand{font-size:2.6rem;display:block}
+
+.hero-ph{background-position:center 30%}
+.timeslabel{font:600 1rem var(--head);margin:0 0 10px;color:var(--espresso)}
+.times{list-style:none;display:flex;gap:12px;padding:0;margin:0 0 24px}
+.times li{flex:1;text-align:center;font:700 clamp(1.5rem,6vw,2.1rem) var(--head);color:var(--teal);background:var(--mint);border-radius:999px;padding:10px 4px}
+.sunset{align-items:center}.sunset b{margin:0}.sunset svg{flex:none}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:34px 0 10px;align-items:start}
+.duo figure{margin:0}
+.duo img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;display:block}
+.duo .a img{border-radius:160px 160px 22px 22px}
+.duo .b{margin-top:44px}.duo .b img{border-radius:22px 22px 160px 22px}
+.banner{width:100%;height:340px;object-fit:cover;object-position:center 55%;border-radius:200px 200px 26px 26px;display:block;margin:22px 0 6px}
+.night{position:relative;background:linear-gradient(160deg,#2b2447,#4a3358);color:#F6EEF7;border-radius:34px;padding:34px}
+.night h2{color:#fff;margin-bottom:12px}
+.night h4{margin:0 0 4px;font:600 1.2rem var(--head)}
+.night h4 [lang=th]{display:block;font:400 .95rem 'Frank Ruhl Libre',sans-serif;opacity:.75}
+.night .hand{color:var(--mango);font-size:1.8rem}
+.night .moon{position:absolute;top:24px;inset-inline-end:26px}
+.places.two{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.wa{display:flex;gap:24px;align-items:center;background:var(--lotus);border-radius:34px;padding:26px;margin-top:44px}
+.wa img{width:150px;height:150px;border-radius:50%;object-fit:cover;border:6px solid #fff;flex:none}
+.wa h2{font-size:1.6rem;margin-bottom:10px}
+.btn.wabtn{background:#1c7d57}.btn.wabtn:hover{background:#145f42}
+.wanum{margin:8px 0 0;font:500 .95rem var(--head);color:var(--muted)}
+.logo{color:var(--espresso)}
+@media (max-width:560px){.wa{flex-direction:column;text-align:center}.night{padding:28px 22px}.night .moon{width:46px;height:46px}.duo{gap:10px}.banner{height:300px}}
+.toc{top:0}
+section.more{scroll-margin-top:70px}
+[id^=g-]{scroll-margin-top:70px}
+footer .logo{color:#fff}</style>
+</head>
+<body>
+<main id="guide">
+  <div class="gtop"><div class="wrap">
+    <div class="top"><span class="logo"><b>Thailand</b><i>as is</i></span></div>
+    <div class="ghero">
+      <div>
+        <p class="eyebrow">מסלול · בנגקוק</p>
+        <h1>24 השעות האחרונות שלכם בתאילנד</h1>
+        <p class="hand" style="font-size:1.9rem;margin:0 0 12px">בלי לחזור למרכז בנגקוק</p>
+        <p>שוק בן יותר ממאה שנה, שייט עם חתולים בשקיעה, אוכל רחוב מקומי, לינה על התעלה, ואפילו קניות אחרונות לפני הטיסה.</p>
+        <div class="meta"><span class="tag">חצי יום</span><span class="tag">לילה לפני טיסה</span><span>עודכן 10.12.2026</span><span class="ltr">@omri.aviam</span></div>
+        <a class="btn" href="#g-tip">טיפ הזהב ↓</a>
+      </div>
+      <div class="photo img hero-ph" role="img" aria-label="עמרי בשייט עם חתולה על הכתף" style="background-image:url(img/hero.jpg)"></div>
+    </div></div>
+  <nav class="toc" aria-label="ניווט מהיר"><div class="wrap"><a href="#g-tip">טיפ הזהב</a><a href="#g-route">המסלול</a><a href="#g-boat">השייט</a><a href="#g-arrive">איפה לרדת</a><a href="#g-more">עוד בשוק</a><a href="#g-night">שוק לילה</a><a href="#g-shop">שופינג</a><a href="#g-check">צ'ק־ליסט</a></div></nav>
+
+  <article class="wrap"><div class="col">
+    <aside class="tipnote" id="g-tip">
+      <span class="hand">טיפ הזהב שלי</span>
+      <h2>תשמרו את זה ללילה האחרון</h2>
+      <p>טסים חזרה משדה התעופה הגדול של <span class="ltr">Suvarnabhumi</span>? שמרו את שייט החתולים ליום שלפני הטיסה, וישנו באותו בית הארחה. תסיימו את הטיול בשוק על המים, ולמחרת תהיו קרובים הרבה יותר לשדה.</p>
+      <p><strong>והבונוס: השייט כלול במחיר הלינה.</strong> למבקר הוא עולה 300 באט. זה לא אומר שהלינה חינם, אז השוו את מחיר החדר הכולל.</p>
+      <p class="note">מתאים ל־<span class="ltr">BKK</span> בלבד, לא ל־<span class="ltr">DMK</span>.</p>
+      <a class="btn" href="https://www.facebook.com/siyaekhuatakhe" rel="noopener">בדקו זמינות ושאלו על השייט</a>
+    </aside>
+
+    <p class="eyebrow" id="g-route">המסלול</p>
+    <h2>איך נראה היום</h2>
+    <ul class="timeline">
+      <li class="opt"><b class="ltr">10:00–13:30</b>אופציונלי: קניות באחד משני האאוטלטים. <a href="#g-shop">לאאוטלטים ↓</a></li>
+      <li><b class="ltr">14:30–15:30</b>מגיעים לשוק <span class="ltr">Hua Takhe</span>, צ'ק־אין אם לנים, שיטוט וקפה.</li>
+      <li><b class="ltr">16:00 / 16:40 / 17:20</b>שייט החתולים. הגיעו 20–30 דקות לפני.</li>
+      <li class="opt"><b>אחרי השייט</b>אופציונלי: ארוחת ערב בשוק הלילה. <a href="#g-night">לשוק הלילה ↓</a></li>
+    </ul>
+
+    <p class="eyebrow" id="g-boat" style="margin-top:56px">השייט</p>
+    <h2>מחיר והזמנה</h2>
+    <div class="ticket">
+      <div><span class="big">300 ฿</span><small>לאדם, למי שלא לן במקום</small></div>
+      <div><span class="big teal">כלול</span><small>לאורחי הלינה</small></div>
+    </div>
+    <p class="timeslabel">השיט מתקיים שלוש פעמים ביום, בשעות הערב:</p>
+    <ul class="times"><li class="ltr">16:00</li><li class="ltr">16:40</li><li class="ltr">17:20</li></ul>
+    <dl class="facts">
+      <dt>הזמנה</dt><dd>מראש, דרך עמוד הפייסבוק.</dd>
+      <dt>תשלום</dt><dd>בהגעה: מזומן, אשראי, <span class="ltr">Alipay</span>, <span class="ltr">WeChat Pay</span>.</dd>
+    </dl>
+    <aside class="sunset">
+      <svg width="46" height="46" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 34h36" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M14 34a10 10 0 0 1 20 0" fill="var(--mango)"/><path d="M24 12v6M10 20l4 4M38 20l-4 4" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M12 41h24" stroke="currentColor" stroke-width="3" stroke-linecap="round" opacity=".5"/></svg>
+      <b>לשיט הכי יפה, בחרו את שעת היציאה שלפני השקיעה.</b>
+    </aside>
+    <div class="duo">
+      <figure class="a"><img src="img/bow.jpg" width="1080" height="1350" loading="lazy" alt="שני חתולים על חרטום הסירה מול בתי העץ שעל התעלה"></figure>
+      <figure class="b"><img src="img/cat.jpg" width="1080" height="1350" loading="lazy" alt="חתולה לבנה עם עין כחולה ועין ירוקה בסירה"></figure>
+    </div>
+    <p style="margin-top:30px"><span class="hand" style="font-size:1.5rem">להעתיק ולשלוח ↓</span></p>
+    <p class="note" style="margin:0 0 8px">החליפו את <mark class="fill ltr">[date]</mark> בתאריך המבוקש ואת <mark class="fill ltr">[number]</mark> במספר המשתתפים.</p>
+    <div class="copymsg" id="bookMsg">Hello! I'd like to book the cat boat ride on <mark class="fill">[date]</mark> for <mark class="fill">[number]</mark> people. What times are available, and how long is the ride? Could you please confirm the total price and the correct drop-off point? Thank you!</div>
+    <div class="share"><button class="btn soft" type="button" id="copyMsg">העתקת ההודעה</button><a class="btn" href="https://www.facebook.com/HuatakheCat" rel="noopener">הזמנת שייט</a></div>
+
+    <div class="navbox" id="g-arrive">
+      <span class="hand">חשוב!</span>
+      <h2>כאן בדיוק צריך לרדת</h2>
+      <p>אל תנווטו לפי שם בית הקפה אם אתם ברכב. הניווט עלול להוביל לסמטה צרה בלי חניה.</p>
+      <ol class="steps">
+        <li>סעו עד סוף הרחוב (כ־200 מטר), פנו ימינה והחנו.</li>
+        <li>חזרו ברגל בכיוון שממנו הגעתם וחצו את הגשר.</li>
+        <li>פנו ימינה והמשיכו כ־200 מטר. בית הקפה מימין, לפני גשר העץ.</li>
+      </ol>
+      <a class="btn" href="https://goo.gl/maps/KP952ghpSFrXQuAX9" rel="noopener">פתחו את נקודת ההורדה במפות</a>
+    </div>
+
+    <section class="more" id="g-more" aria-labelledby="h-more">
+      <p class="eyebrow">יש עוד זמן?</p>
+      <h2 id="h-more">מה עוד שווה לעשות בשוק</h2>
+      <p class="note">כולם בשוק <span class="ltr">Hua Takhe</span> או ליד הכניסה אליו, במרחק הליכה.</p>
+      <img class="banner" src="img/alley.jpg" width="1080" height="1080" loading="lazy" alt="סמטה בין בתי עץ בשוק Hua Takhe">
+
+      <h3 class="cat"><span class="hand">סדנאות ואמנות</span></h3>
+      <div class="places">
+        <article class="place c-terra"><h4>iJoi Studio <span lang="th">ไอจอย สตูดิโอ</span></h4><p>בופה ציור על קנבס מול התעלה. צבעים ומכחולים ללא הגבלה, ובלי לחץ של זמן.</p><div class="pmeta"><span>כ־199 ฿</span><span>ג׳–א׳ <span class="ltr">11:00–20:00</span></span></div><a class="btn soft sm" href="https://www.google.com/maps/search/?api=1&amp;query=ijoi%20studio&amp;query_place_id=ChIJw1EG2eVnHTERq6ZI_yEnVbg" rel="noopener">ניווט</a></article>
+        <article class="place c-terra"><h4>Memories’s Life Resin Art</h4><p>מחזיק מפתחות או תכשיט משרף ופרחים מיובשים, מזכרת שעושים בעצמכם.</p><div class="pmeta"><span>כ־150 ฿ ליצירה</span><span>שבת–ראשון <span class="ltr">10:00–18:00</span></span></div><a class="btn soft sm" href="https://www.google.com/maps/search/?api=1&amp;query=Memories%27s%20Life%20Resin%20Art%20Workshop&amp;query_place_id=ChIJh6W3NUtpHTERQOHq130fZq8" rel="noopener">ניווט</a></article>
+        <article class="place c-terra"><h4>Baan Ton Makham <span lang="th">บ้านต้นมะขาม</span></h4><p>מרכז קהילתי למלאכות מסורתיות: דגמי סירות, עפיפונים והכנת קינוחים.</p><div class="pmeta"><span>פעילות ומחיר בתיאום מראש</span><span>קהילת השוק: <a class="ltr" href="tel:+66837714111">083-771-4111</a></span></div><a class="btn soft sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%A1%E0%B8%B0%E0%B8%82%E0%B8%B2%E0%B8%A1&amp;query_place_id=ChIJBW1oKQBnHTERZYIaWeh_VPs" rel="noopener">ניווט</a></article>
+      </div>
+
+      <h3 class="cat"><span class="hand">אוכל וקפה</span></h3>
+      <div class="places">
+        <article class="place c-mango"><h4>Phongjiwanich <span lang="th">พงษ์จิวานิช</span></h4><p>מאפייה משפחתית בת יותר מ־120 שנה. טעמו מאפה סיני מסורתי במילוי ביצים מלוחות, או את מאפה העלים הנדיר <span class="ltr">Khanom Bai Mai</span>.</p><div class="pmeta"><span>מדי יום <span class="ltr">08:00–18:00</span></span></div><a class="btn soft sm" href="https://www.google.com/maps/search/?api=1&amp;query=Phon%20Chiwanit%20Shop&amp;query_place_id=ChIJ45MHrTJmHTERevxBtklRljg" rel="noopener">ניווט</a></article>
+        <article class="place c-mango"><h4>Gouchan <span lang="th">โกวจัน</span></h4><p>מסעדה משפחתית ותיקה, ידועה בפאד תאי ובקינוח נדיר מגבעולי לוטוס אדום.</p><div class="pmeta"><span>מדי יום <span class="ltr">06:00–17:30</span></span></div><a class="btn soft sm" href="https://www.google.com/maps/search/?api=1&amp;query=Gouchan%20Hua%20Takhe%20Market&amp;query_place_id=ChIJYVy5WS1mHTERq9wKx7N-5Dw" rel="noopener">ניווט</a></article>
+        <article class="place c-mango"><h4>Smell Dream <span lang="th">กลิ่นฝัน</span></h4><p>קפה בהכנה ידנית בבית עץ על התעלה. חפשו את משקה פרחי האפונה הכחולה והליים, עם קרח בצורת תנין.</p><div class="pmeta"><span>מדי יום <span class="ltr">10:00–18:00</span></span></div><a class="btn soft sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E0%B8%81%E0%B8%A5%E0%B8%B4%E0%B9%88%E0%B8%99%E0%B8%9D%E0%B8%B1%E0%B8%99%20smell%20dream&amp;query_place_id=ChIJrSAVOphnHTER8mDaBQvg-k4" rel="noopener">ניווט</a></article>
+      </div>
+
+      <h3 class="cat"><span class="hand">פינה היסטורית</span></h3>
+      <div class="places one">
+        <article class="place c-teal"><h4>Pung Tao Kong Shrine <span lang="th">ศาลเจ้าปึงเถ่ากง</span></h4><p>לפי מסורת הקהילה, במקדש הסיני שמורה גולגולת התנין שנמצאה כשחפרו את התעלה, וממנה קיבל השוק את שמו. ליד הכניסה לשוק, בצד שוק <span class="ltr">Udomphon</span>.</p><a class="btn soft sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E0%B8%A8%E0%B8%B2%E0%B8%A5%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B8%9B%E0%B8%B6%E0%B8%87%E0%B9%80%E0%B8%96%E0%B9%88%E0%B8%B2%E0%B8%81%E0%B8%87&amp;query_place_id=ChIJBUwlMwBnHTER_CP4DZm0OS8" rel="noopener">ניווט</a></article>
+      </div>
+    </section>
+
+    <section class="more night" id="g-night" aria-labelledby="h-night">
+      <svg class="moon" width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><path d="M42 8a24 24 0 1 0 14 38A20 20 0 0 1 42 8z" fill="var(--mango)"/><circle cx="52" cy="16" r="2.5" fill="#fff"/><circle cx="14" cy="12" r="1.8" fill="#fff"/><circle cx="58" cy="30" r="1.5" fill="#fff"/></svg>
+      <span class="hand">ובערב</span>
+      <h2 id="h-night">שוק הלילה</h2>
+      <h4>Suvarnabhumi Flea Market <span lang="th">ตลาดนัดสุวรรณภูมิ</span></h4>
+      <p>שוק ערב מקומי עם אוכל רחוב, בגדים ומוצרים זולים.</p>
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Suvarnabhumi%20Flea%20Market&amp;query_place_id=ChIJAfBtYMpnHTERibeHyxxEQR0" rel="noopener">ניווט</a>
+    </section>
+
+    <section class="more" id="g-shop" aria-labelledby="h-shop">
+      <p class="eyebrow">בדרך לשדה</p>
+      <h2 id="h-shop">קניות: שני אאוטלטים</h2>
+      <p class="note">ליד שדה התעופה, צריך לנסוע אליהם מהשוק.</p>
+      <div class="places two">
+<article class="place c-teal"><span class="kind">אאוטלט</span><h4>Central Village Outlet</h4><p>מתחם אאוטלט פתוח ליד שדה התעופה: מותגים בינלאומיים, אופנה ומותגי יוקרה.</p><div class="links"><a class="btn soft sm" href="https://www.google.com/maps/search/?api=1&amp;query=Central%20Village%20Outlet&amp;query_place_id=ChIJDVO1Ob5dHTERexXu9EM9pcE" rel="noopener">ניווט</a><a class="btn soft sm" href="https://www.centralvillageoutlet.com/en/about-us" rel="noopener">אתר רשמי</a></div></article>
+        <article class="place c-teal"><span class="kind">אאוטלט</span><h4>Siam Premium Outlets Bangkok</h4><p>מתחם אאוטלט גדול עם מותגי ספורט, אופנה ופרימיום. שווה לבדוק מראש אילו מותגים מעניינים אתכם.</p><div class="links"><a class="btn soft sm" href="https://www.google.com/maps/search/?api=1&amp;query=Siam%20Premium%20Outlets%20Bangkok&amp;query_place_id=ChIJcQ3OT1ppHTER4-KgFGghqec" rel="noopener">ניווט</a><a class="btn soft sm" href="https://www.siampremiumoutlets.com/en/search" rel="noopener">אתר רשמי</a></div></article>
+              </div>
+    </section>
+
+    <p class="eyebrow" id="g-check">לפני שיוצאים</p>
+    <h2>צ'ק־ליסט</h2>
+    <ul class="check">
+      <li>הטיסה יוצאת מ־<span class="ltr">BKK</span>, לא מ־<span class="ltr">DMK</span>.</li>
+      <li>הזמנתם חדר ושייט, וקיבלתם אישור למחיר ולשעה.</li>
+      <li>שמרתם את נקודת ההורדה, לא רק את שם בית הקפה.</li>
+      <li>תיאמתם הסעה לשדה עם מרווח זמן מספק.</li>
+    </ul>
+    <div class="share"><button class="btn soft" type="button" id="shareBtn">שיתוף המדריך</button></div>
+    <div class="wa">
+      <img src="img/tabby.jpg" width="840" height="840" loading="lazy" alt="חתול יושב על דופן הסירה">
+      <div>
+        <h2>יש לכם שאלה?</h2>
+        <a class="btn wabtn" href="https://wa.me/972545460080" rel="noopener"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.3z"/><path d="M9 8.5c0 4 2.5 6.5 6.5 6.5l1-1.6-2.4-1.1-.9 1c-1.4-.6-2.2-1.500-2.8-2.800l1-.9L10.300 7.200z"/></svg>כתבו לי בוואטסאפ</a>
+        <p class="ltr wanum">+972 54-546-0080</p>
+      </div>
+    </div>
+    <div class="sign"><span class="hand">תהנו, עמרי</span></div>
+  </div></article>
+
+  <footer>
+    <svg class="wv" viewBox="0 0 1440 42" preserveAspectRatio="none" aria-hidden="true"><path d="M0 42V22C300 0 600 0 900 18s400 20 540 4v20Z" fill="var(--espresso)"/></svg>
+    <div class="wrap"><span class="logo"><b>Thailand</b><i>as is</i></span><p>תאילנד, כמו שהיא · <a href="https://www.instagram.com/omri.aviam/" class="ltr" rel="noopener">@omri.aviam</a></p></div>
+  </footer>
+</main>
+<script>
+document.getElementById('copyMsg').addEventListener('click', async e => {
+  const b = e.currentTarget, t = document.getElementById('bookMsg').textContent.trim();
+  try { await navigator.clipboard.writeText(t); b.textContent = 'הועתק ✓'; }
+  catch { b.textContent = 'סמנו והעתיקו ידנית'; }
+  setTimeout(() => b.textContent = 'העתקת ההודעה', 2500);
+});
+document.getElementById('shareBtn').addEventListener('click', async e => {
+  const b = e.currentTarget, url = location.href.split('#')[0];
+  try {
+    if (navigator.share) await navigator.share({ title: document.title, url });
+    else { await navigator.clipboard.writeText(url); b.textContent = 'הקישור הועתק ✓'; setTimeout(() => b.textContent = 'שיתוף המדריך', 2500); }
+  } catch {}
+});
+</script>
+</body>
+</html>
