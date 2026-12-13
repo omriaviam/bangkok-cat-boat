@@ -3,419 +3,606 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>24 השעות האחרונות בבנגקוק | Thailand As Is</title>
+<title>שייט החתולים בשוק הואה טאקה | Thailand As Is</title>
+<meta name="claude:search" content="מדריך טיולים אישי בעברית לשייט החתולים בשוק Hua Takhe ליד שדה התעופה של בנגקוק. כולל מסלול יום, שעות ומחיר השייט, הוראות הגעה, סדנאות, אוכל, שוק לילה ואאוטלטים. עיצוב בהיר עם תמונות מקוריות, תפריט אייקונים וכרטיסי מקומות.">
 <meta name="description" content="שוק בן יותר ממאה שנה, שייט עם חתולים בשקיעה ולילה על התעלה, קרוב לשדה התעופה.">
 <meta property="og:image" content="https://omriaviam.github.io/bangkok-cat-boat/img/hero.jpg">
 <meta property="og:url" content="https://omriaviam.github.io/bangkok-cat-boat/">
 <meta property="og:type" content="article">
-<meta property="og:title" content="24 השעות האחרונות שלכם בתאילנד">
+<meta property="og:title" content="שייט החתולים בשוק הואה טאקה">
 <meta property="og:description" content="שייט החתולים, השוק על התעלה ומה עושים לפני הטיסה.">
+<meta name="theme-color" content="#FFFFFF">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Frank+Ruhl+Libre:wght@400;500;700&family=Gveret+Levin&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700;800&family=Frank+Ruhl+Libre:wght@400;500;700&family=Gveret+Levin&display=swap" rel="stylesheet">
 <style>
+/* ============ Thailand As Is · guide design system ============
+   tokens → base → components (pill, btn, eyebrow, panel, iconnav,
+   timeline, stat, mosaic, spot, place, cta) → sections            */
 :root{
-  --sand:#FBF6EF; --paper:#FFFDF9; --espresso:#2E2622; --ink:#3A302B; --muted:#7A6D64;
-  --terra:#D2693C; --terra-ink:#B4532A; --mango:#F2A93B; --teal:#2A8C82; --mint:#D7F0EA; --lotus:#F6D4CF; --line:#EADFD3;
-  --head:'Fredoka',sans-serif; --body:'Frank Ruhl Libre',serif; --hand:'Gveret Levin',cursive;
+  color-scheme:light;
+  --white:#FFFFFF; --stone:#F4F1EC; --stone-2:#ECE6DE; --line:#E3DCD2;
+  --ink:#2A2420; --body:#4B433D; --muted:#80766D;
+  --mint:#DDF0EC; --teal:#1E766C; --teal-ink:#145A52;
+  --terra:#D5653A; --terra-ink:#B04E27; --mango:#F2A93B; --sun:#FFE7A8;
+  --night:#231E3A; --night-2:#3B2F55;
+  --head:'Rubik',system-ui,sans-serif; --body-f:'Frank Ruhl Libre',Georgia,serif; --hand:'Gveret Levin',cursive;
+  --r-s:10px; --r-m:18px; --r-l:28px; --r-xl:44px;
+  --wrap:1200px; --col:720px;
 }
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
-body{margin:0;background:var(--sand);color:var(--ink);font:400 18px/1.75 var(--body)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--white);color:var(--body);font:400 1.125rem/1.8 var(--body-f);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
 a{color:inherit}
-:focus-visible{outline:3px solid var(--teal);outline-offset:3px;border-radius:6px}
-.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px;border-radius:8px}
 .ltr{direction:ltr;unicode-bidi:isolate;display:inline-block}
-h1,h2,h3{font-family:var(--head);font-weight:600;line-height:1.1;margin:0 0 .35em;color:var(--espresso)}
-h2{font-size:clamp(1.8rem,3.6vw,2.6rem)}
-h3{font-size:1.3rem}
-.eyebrow{font:600 .8rem var(--head);letter-spacing:.16em;color:var(--terra-ink);margin:0 0 6px}
-.hand{font-family:var(--hand);font-weight:400;color:var(--terra);font-size:1.25em;line-height:1}
-.scribble{position:relative;white-space:nowrap}
-.scribble svg{position:absolute;inset-inline:-4%;bottom:-.28em;width:108%;height:.5em;overflow:visible}
-.note{font-size:.82rem;color:var(--muted);font-family:var(--head);font-weight:500}
-section{padding:84px 0}
-.photo{position:relative;background:#8aa198;color:#fff;overflow:hidden;display:flex;align-items:flex-end;padding:14px;font:500 .78rem var(--head)}
-.photo::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,transparent 0 16px,rgba(255,255,255,.09) 16px 32px)}
-.photo.img{background-size:cover;background-position:center}
-.photo.img::before,.hero .bg[style]::before{display:none}
-.photo span{position:relative;font-size:.7rem;opacity:.85;background:rgba(0,0,0,.35);padding:3px 9px;border-radius:999px}
-.p-warm{background:#b98a6a}.p-teal{background:#5f9c94}.p-dusk{background:#9b7e9e}.p-leaf{background:#7c9a6a}.p-sun{background:#d39a5a}
-.btn{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:10px 22px;border-radius:999px;background:var(--terra);color:#fff;text-decoration:none;font:600 1rem var(--head);border:0;cursor:pointer;transition:transform .2s,background .2s}
-.btn:hover{background:var(--terra-ink);transform:translateY(-1px)}
-.btn.soft{background:var(--paper);color:var(--espresso);box-shadow:inset 0 0 0 2px var(--line)}
-.chip{display:inline-flex;align-items:center;min-height:40px;padding:6px 16px;border-radius:999px;background:rgba(255,255,255,.18);color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.6);text-decoration:none;font:600 .92rem var(--head)}
-.lift{transition:transform .25s}
-.lift:hover{transform:translateY(-4px)}
+.wrap{max-width:var(--wrap);margin-inline:auto;padding-inline:clamp(18px,4vw,40px)}
+.col{max-width:var(--col);margin-inline:auto}
+.skip{position:absolute;inset-inline-start:12px;top:-60px;background:var(--ink);color:#fff;padding:10px 16px;border-radius:var(--r-s);z-index:99;text-decoration:none;font:600 1rem var(--head)}
+.skip:focus{top:12px}
 
-/* switcher (internal) */
-.switcher{position:sticky;top:0;z-index:60;background:#111;color:#fff;font:14px Fredoka,sans-serif;padding:8px 12px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
-.switcher button{background:#333;color:#fff;border:0;border-radius:6px;padding:6px 10px;font:inherit;cursor:pointer}
-.switcher button[aria-pressed=true]{background:var(--mango);color:#111}
-@media (max-width:760px){.switcher{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;font-size:12px}}
+/* type */
+h1,h2,h3,h4{font-family:var(--head);color:var(--ink);margin:0 0 .4em;letter-spacing:-.01em}
+h1{font-weight:800;line-height:1.02;font-size:clamp(2.6rem,6.2vw,4.7rem)}
+h2{font-weight:700;line-height:1.08;font-size:clamp(1.9rem,3.6vw,2.75rem)}
+h3{font-weight:700;line-height:1.2;font-size:clamp(1.35rem,2.2vw,1.6rem)}
+h4{font-weight:600;line-height:1.3;font-size:1.2rem}
+p{margin:0 0 1em}
+.lead{font-size:clamp(1.15rem,1.8vw,1.3rem);line-height:1.75;color:var(--body)}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font:600 .95rem var(--head);color:var(--terra-ink);margin:0 0 10px}
+.eyebrow::before{content:"";width:22px;height:2px;background:currentColor;border-radius:2px}
+.hand{font-family:var(--hand);font-weight:400;color:var(--terra);line-height:1}
+.note{font:400 .95rem/1.6 var(--head);color:var(--muted)}
+a.u{text-decoration:none;background:linear-gradient(var(--mint),var(--mint)) 0 100%/100% .38em no-repeat;transition:background-size .2s}
+a.u:hover{background-size:100% 100%}
 
-/* header */
-.top{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:18px 0}
-.logo{display:inline-flex;flex-direction:column;direction:ltr;text-decoration:none;line-height:.9}
-.logo b{font:700 1.65rem var(--head);letter-spacing:-.01em}
-.logo i{font:400 1.5rem var(--hand);color:var(--mango);margin-inline-start:44%;margin-top:-4px;transform:rotate(-6deg);font-style:normal}
-.nav{display:flex;gap:26px;list-style:none;margin:0;padding:0;font:600 1rem var(--head)}
-.nav a{text-decoration:none}
-.round{width:46px;height:46px;border-radius:50%;border:0;background:rgba(255,255,255,.92);display:grid;place-items:center;cursor:pointer;color:var(--espresso)}
-@media (max-width:840px){.nav{display:none}}
+/* pills & buttons */
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px;padding:0;list-style:none}
+.pill{display:inline-flex;align-items:center;gap:6px;min-height:34px;padding:4px 14px;border-radius:999px;background:var(--mint);color:var(--teal-ink);font:600 .92rem var(--head)}
+.pill.sun{background:var(--sun);color:#6B4A07}
+.pill.plain{background:transparent;color:var(--muted);padding-inline:4px;font-weight:500}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:10px 24px;border-radius:999px;border:0;background:var(--ink);color:#fff;text-decoration:none;font:600 1rem var(--head);cursor:pointer;transition:transform .2s,background .2s}
+.btn:hover{background:#000;transform:translateY(-1px)}
+.btn.terra{background:var(--terra)}.btn.terra:hover{background:var(--terra-ink)}
+.btn.light{background:var(--white);color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
+.btn.light:hover{background:var(--stone)}
+.btn.sm{min-height:44px;padding:8px 18px;font-size:.95rem}
+.btn.wa{background:#1C7D57}.btn.wa:hover{background:#145F42}
+.btn svg{flex:none}
+.arrow{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.18)}
+.btn.light .arrow,.btn.link .arrow{background:var(--ink);color:#fff}
+.btn.link{background:none;color:var(--ink);padding:0;min-height:44px}
+.btn.link:hover{background:none;transform:none;text-decoration:underline;text-decoration-color:var(--teal)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 
-/* hero */
-.hero{position:relative;color:#fff}
-.hero .bg{position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,20,15,.35),rgba(30,20,15,.15) 40%,rgba(30,20,15,.45)),#7f978d;border-radius:0}
-.hero .bg::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,transparent 0 18px,rgba(255,255,255,.07) 18px 36px)}
-.hero .bg span{position:absolute;bottom:90px;inset-inline-end:24px;font:500 .78rem var(--head);background:rgba(0,0,0,.35);padding:3px 10px;border-radius:999px}
-.hero .in{position:relative;padding-bottom:150px}
-.hero .logo b{color:#fff}
-.hero .nav a{color:#fff}
-.hero .copy{text-align:center;max-width:820px;margin:70px auto 0}
-.hero h1{color:#fff;font-size:clamp(2.6rem,7vw,5.4rem);font-weight:700;letter-spacing:-.01em}
-.hero h1 .hand{color:var(--mango);font-size:1.15em;display:inline-block;transform:rotate(-4deg)}
-.hero p.lead{font-size:1.2rem;max-width:560px;margin:0 auto 28px;opacity:.95}
-.search{position:relative;max-width:600px;margin:0 auto}
-.search input{width:100%;min-height:62px;border:0;border-radius:999px;padding:0 26px 0 70px;font:500 1.05rem var(--head);color:var(--espresso);background:#fff;box-shadow:0 14px 40px rgba(0,0,0,.18)}
-.search button{position:absolute;left:8px;top:8px;height:46px;padding:0 20px;border-radius:999px;border:0;background:var(--terra);color:#fff;font:600 .95rem var(--head);cursor:pointer}
-.sugg{position:absolute;inset-inline:0;top:70px;background:#fff;color:var(--espresso);border-radius:22px;box-shadow:0 18px 40px rgba(0,0,0,.16);list-style:none;margin:0;padding:10px;text-align:start;display:none;z-index:5}
-.search:focus-within .sugg{display:block}
-.sugg a{display:flex;justify-content:space-between;padding:10px 14px;border-radius:14px;text-decoration:none;font:500 1rem var(--head)}
-.sugg a:hover,.sugg a:focus{background:var(--sand)}
-.sugg small{color:var(--muted)}
-.trend{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px;align-items:center;font:600 .9rem var(--head)}
-.wave{position:absolute;bottom:-1px;left:0;width:100%;height:90px}
+/* ---------- header + hero ---------- */
+.top{position:relative;z-index:3;display:flex;align-items:center;justify-content:space-between;padding-block:22px}
+.logo{display:inline-flex;flex-direction:column;direction:ltr;text-decoration:none;line-height:.86;color:var(--ink)}
+.logo b{font:800 1.55rem var(--head);letter-spacing:-.02em}
+.logo i{font:400 1.45rem var(--hand);color:var(--mango);margin-inline-start:46%;margin-top:-2px;transform:rotate(-6deg);font-style:normal}
+.top .handle{font:500 .95rem var(--head);color:var(--muted);text-decoration:none}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(28px,5vw,72px);align-items:center;padding-bottom:clamp(40px,6vw,80px)}
+.hero .copy{padding-block:10px 0}
+.sub{font:600 clamp(1.25rem,2.1vw,1.55rem)/1.35 var(--head);color:var(--ink);margin:6px 0 18px}
+.sub .hand{display:block;font-size:1.55em;margin-top:6px;color:var(--terra)}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;font:500 .95rem var(--head);color:var(--muted);margin:22px 0 28px}
+.blob{position:relative;margin-block:0;margin-inline-start:0;margin-inline-end:calc(-1 * clamp(18px,4vw,40px) - max(0px,(100vw - var(--wrap))/2));}
+.blob img{width:100%;aspect-ratio:1/1.08;object-fit:cover;object-position:center 28%;border-radius:0 52% 40% 0 / 0 46% 54% 0}
+.blob .tag{position:absolute;bottom:9%;inset-inline-start:2%;background:var(--white);color:var(--ink);border-radius:var(--r-m);padding:10px 16px 10px 14px;font:600 .95rem/1.3 var(--head);box-shadow:0 10px 30px rgba(40,25,10,.12);display:flex;align-items:center;gap:10px;max-width:250px}
+.blob .tag small{display:block;font-weight:400;color:var(--muted);font-size:.85rem}
+@media (max-width:900px){
+  .top{position:absolute;inset-inline:0;padding-inline:clamp(18px,4vw,40px)}
+  .top .logo{color:#fff}.top .handle{color:#fff;opacity:.9}
+  .hero{grid-template-columns:1fr;padding-top:0}
+  .blob{order:-1;margin-inline:calc(-1 * clamp(18px,4vw,40px))}
+  .blob img{aspect-ratio:auto;height:min(74vh,620px);border-radius:0 0 50% 50% / 0 0 9% 9%}
+  .blob::after{content:"";position:absolute;inset:0 0 auto;height:160px;background:linear-gradient(rgba(20,12,6,.45),transparent);border-radius:0;pointer-events:none}
+  .blob .tag{bottom:28px;inset-inline-start:clamp(18px,4vw,40px)}
+}
 
-/* picks: mixed shapes, not identical cards */
-.picks{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:26px;align-items:end}
-@media (max-width:860px){.picks{grid-template-columns:1fr 1fr}.picks .big{grid-column:1/-1}}
-.pick{text-decoration:none;display:block}
-.pick .photo{border-radius:26px}
-.pick.big .photo{height:460px;border-radius:220px 220px 26px 26px}
-.pick.arch .photo{height:330px;border-radius:26px 26px 140px 26px}
-.pick.circ .photo{height:280px;border-radius:50%;aspect-ratio:1;height:auto}
-.pick h3{margin-top:16px}
-.pick p{margin:0;color:var(--muted);font-size:1rem}
-.sticker{position:absolute;top:18px;inset-inline-start:18px;background:var(--mango);color:var(--espresso);font:700 .85rem/1.1 var(--head);width:78px;height:78px;border-radius:50%;display:grid;place-items:center;text-align:center;transform:rotate(-10deg);box-shadow:0 6px 14px rgba(0,0,0,.15);z-index:2}
-.pick{position:relative}
-.pick.circ .photo,.about .photo{justify-content:center}
+/* ---------- icon nav (TOC) ---------- */
+.ico{width:30px;height:30px;flex:none;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.toc{background:var(--stone);border-radius:var(--r-l);padding:clamp(18px,3vw,30px)}
+.toc h2{font-size:1.05rem;font-weight:600;color:var(--muted);margin:0 0 14px}
+.toc ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.toc a{display:flex;align-items:center;gap:12px;min-height:60px;padding:10px 14px;border-radius:var(--r-m);background:var(--white);text-decoration:none;font:600 1.02rem var(--head);color:var(--ink);transition:transform .2s,box-shadow .2s}
+.toc a:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(40,25,10,.08)}
+.toc .ib{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--mint);color:var(--teal-ink);flex:none}
+.toc li:nth-child(3n+2) .ib{background:var(--sun);color:#7a5208}
+.toc li:nth-child(3n) .ib{background:#F8DED3;color:var(--terra-ink)}
+.toc .ib .ico{width:24px;height:24px}
+@media (max-width:900px){.toc ol{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:380px){.toc a{font-size:.95rem;gap:8px;padding:8px 10px}.toc .ib{width:34px;height:34px}}
+/* sticky mini nav */
+.minibar{position:fixed;inset-inline:0;top:0;z-index:40;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line);transform:translateY(-110%);transition:transform .3s}
+.minibar.on{transform:none}
+.minibar .wrap{display:flex;gap:6px;overflow-x:auto;padding-block:10px;scrollbar-width:none}
+.minibar .wrap::-webkit-scrollbar{display:none}
+.minibar a{flex:none;display:inline-flex;align-items:center;gap:7px;min-height:42px;padding:6px 14px 6px 12px;border-radius:999px;text-decoration:none;font:600 .93rem var(--head);color:var(--body)}
+.minibar a .ico{width:20px;height:20px}
+.minibar a:hover{background:var(--stone)}
+.minibar a[aria-current=true]{background:var(--ink);color:#fff}
 
-/* dark map section */
-.dark{background:var(--espresso);color:#F4EBE2;border-radius:48px;margin:0 14px}
-.dark h2{color:#fff}
-.dark .eyebrow{color:var(--mango)}
-.mapgrid{display:grid;grid-template-columns:1fr minmax(260px,380px);gap:44px;align-items:center}
-@media (max-width:860px){.mapgrid{grid-template-columns:1fr}}
-.mapgrid>*{min-width:0}
-.thmap{width:100%;max-width:380px;justify-self:center;overflow:visible}
-.thmap .rg{stroke:var(--espresso);stroke-width:5;stroke-linejoin:round;opacity:.38}
-.thmap a .rg{opacity:1;cursor:pointer;transition:fill .2s}
-.thmap a:hover .rg,.thmap a:focus .rg{fill:var(--mango)}
-.thmap text{font:600 12px var(--head);fill:#F4EBE2;pointer-events:none}
-.thmap .handnote{font:400 22px var(--hand);fill:var(--mango)}
-.months{display:flex;gap:6px;overflow-x:auto;padding:4px 0 10px;margin:22px 0 6px}
-.months button{min-width:58px;min-height:42px;border-radius:999px;border:0;background:#3E3430;color:#E8DCD0;font:600 .9rem var(--head);cursor:pointer}
-.months button[aria-pressed=true]{background:#fff;color:var(--espresso)}
-.prev{display:grid;grid-template-columns:140px 1fr;gap:18px;align-items:center;background:#3E3430;border-radius:26px;padding:14px;margin-top:18px}
-.prev .photo{height:130px;border-radius:20px}
-.prev h3{color:#fff;margin:0 0 4px}
-.prev p{margin:0 0 8px;font-size:.98rem;color:#E0D3C6}
-.ghost{border:2px dashed #5a4d46;border-radius:20px;padding:14px 18px;color:#BFAFA2;font:500 .9rem var(--head);margin-top:14px}
+/* ---------- sections ---------- */
+.sec{padding-block:clamp(56px,8vw,104px)}
+.band{background:var(--stone)}
+.band.curve{border-radius:var(--r-xl) var(--r-xl) 0 0}
+.head{margin-bottom:clamp(22px,3vw,34px)}
 
-/* stations rail */
-.railhead{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:26px}
-.arrows{display:flex;gap:10px}
-.arrows .round{background:var(--paper);box-shadow:inset 0 0 0 2px var(--line)}
-@media (max-width:760px){.arrows{display:none}}
-.rail{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(230px,270px);gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 4px 18px}
-.rail>*{scroll-snap-align:start}
-.stop{text-decoration:none;position:relative}
-.stop .photo{height:300px;border-radius:24px}
-.stop:nth-child(even) .photo{height:260px;margin-top:40px;border-radius:24px 120px 24px 24px}
-.stop .num{position:absolute;top:-10px;inset-inline-end:-6px;width:52px;height:52px;border-radius:50%;background:var(--paper);display:grid;place-items:center;font:700 1.1rem var(--head);color:var(--terra);box-shadow:0 4px 12px rgba(0,0,0,.12);z-index:2}
-.stop:nth-child(even) .num{top:30px;background:var(--mint);color:var(--teal)}
-.stop h3{margin:14px 0 2px;font-size:1.15rem}
-.stop p{margin:0;color:var(--muted);font-size:.95rem}
+/* tip */
+.tip{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:0;background:var(--sun);border-radius:var(--r-l);overflow:hidden}
+.tip .txt{padding:clamp(26px,4vw,52px)}
+.tip .hand{font-size:2.2rem;display:block;margin-bottom:6px;color:var(--terra-ink)}
+.tip h2{font-size:clamp(1.8rem,3vw,2.4rem)}
+.tip p{color:#4a3d2c}
+.tip .note{color:#7a6a52}
+.tip{align-items:center}.tipimg{padding:clamp(18px,3vw,32px);padding-inline-start:0}
+.tipimg img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:var(--r-l)}
+@media (max-width:820px){.tip{grid-template-columns:1fr}.tipimg{order:-1;padding:18px 18px 0}}
 
-/* gates (calm, polkadot) */
-.gates{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;text-align:center}
-@media (max-width:760px){.gates{grid-template-columns:1fr}}
-.gate{text-decoration:none}
-.gate .photo{height:240px;border-radius:999px 999px 30px 30px;margin:0 auto 16px;max-width:280px}
-.gate h3{font-size:1.5rem;margin:0}
-.gate .hand{font-size:1.3rem}
-.gate.off{opacity:.4;pointer-events:none}
+/* route + timeline */
+.route{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:clamp(30px,6vw,80px);align-items:start}
+.route figure{margin:0;position:sticky;top:96px}
+.route figure img{border-radius:var(--r-l);aspect-ratio:1;object-fit:cover;width:100%}
+figcaption{font:400 .9rem var(--head);color:var(--muted);margin-top:10px}
+.timeline{list-style:none;margin:8px 0 0;padding:0}
+.timeline li{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 22px;padding:0 0 30px}
+.timeline li::before{content:"";position:absolute;inset-inline-start:13px;top:34px;bottom:4px;width:2px;background:repeating-linear-gradient(var(--line) 0 6px,transparent 6px 12px)}
+.timeline li:last-child::before{display:none}
+.timeline .dot{width:28px;height:28px;border-radius:50%;background:var(--terra);box-shadow:0 0 0 6px #FBE4DA;margin-top:6px;grid-row:span 2}
+.timeline li.opt .dot{background:var(--white);border:3px solid var(--teal);box-shadow:0 0 0 6px var(--mint)}
+.timeline b{font:700 1.3rem var(--head);color:var(--ink);display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.timeline b .pill{min-height:26px;font-size:.8rem;padding:2px 10px}
+.timeline p{margin:0}
 
-/* about */
-.about{display:grid;grid-template-columns:260px 1fr;gap:48px;align-items:center;background:var(--lotus);border-radius:48px;padding:48px;margin:0 14px}
-@media (max-width:760px){.about{grid-template-columns:1fr;padding:30px;text-align:center}.about .photo{margin:0 auto}}
-.about .photo{width:240px;height:240px;border-radius:50%;border:8px solid #fff}
-.about .sig{font:400 2.4rem var(--hand);color:var(--terra)}
+/* equal-square groups (reusable) */
+.trio,.duo{display:grid;gap:clamp(10px,1.6vw,18px)}
+.trio{grid-template-columns:repeat(3,minmax(0,1fr))}
+.duo{grid-template-columns:repeat(2,minmax(0,1fr))}
+.trio figure,.duo figure{margin:0}
+.trio img,.duo img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:var(--r-m)}
 
-footer{margin-top:90px;background:var(--espresso);color:#D8CABE;padding:60px 0 40px;position:relative}
-footer .wv{position:absolute;top:-40px;left:0;width:100%;height:42px}
-footer .logo b{color:#fff}
-
-/* ---------- guide ---------- */
-.gtop{background:var(--sand)}
-.ghero{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center;padding:30px 0 50px}
-@media (max-width:860px){.ghero{grid-template-columns:1fr}}
-.ghero .photo{height:520px;border-radius:260px 260px 30px 30px}
-@media (max-width:860px){.ghero .photo{height:380px}}
-.ghero h1{font-size:clamp(2.1rem,4.6vw,3.6rem);font-weight:700}
-.meta{display:flex;flex-wrap:wrap;gap:8px 16px;font:500 .9rem var(--head);color:var(--muted);margin:14px 0 22px}
-.meta .tag{background:var(--mint);color:var(--teal);padding:4px 12px;border-radius:999px}
-.toc{position:sticky;top:46px;z-index:5;background:rgba(251,246,239,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
-.toc .wrap{display:flex;gap:8px;overflow-x:auto;padding:10px 22px}
-.toc a{flex:none;text-decoration:none;font:600 .92rem var(--head);padding:8px 14px;border-radius:999px;background:var(--paper);box-shadow:inset 0 0 0 1.5px var(--line)}
-.col{max-width:740px;margin:0 auto}
-.tipnote{position:relative;background:#FFF1C9;padding:34px 34px 28px;border-radius:6px;transform:rotate(-1deg);box-shadow:0 14px 30px rgba(120,80,20,.12);margin:56px 0}
-.tipnote::before{content:"";position:absolute;top:-14px;inset-inline-start:40%;width:120px;height:28px;background:rgba(210,105,60,.35);transform:rotate(3deg)}
-.tipnote .hand{font-size:2rem;display:block;margin-bottom:4px}
-.tipnote h2{font-size:1.7rem}
-.timeline{list-style:none;padding:0;margin:26px 0;position:relative}
-.timeline::before{content:"";position:absolute;inset-inline-start:11px;top:8px;bottom:8px;border-inline-start:2px dashed var(--terra)}
-.timeline li{position:relative;padding-inline-start:44px;margin-bottom:22px}
-.timeline li::before{content:"";position:absolute;inset-inline-start:2px;top:8px;width:20px;height:20px;border-radius:50%;background:var(--paper);border:4px solid var(--terra)}
-.timeline li.opt::before{border-color:var(--teal)}
-.timeline b{font:600 1rem var(--head);display:block;text-align:right;color:var(--espresso)}
-.ticket{display:grid;grid-template-columns:1fr 1fr;background:var(--paper);border-radius:22px;overflow:hidden;box-shadow:0 10px 26px rgba(60,40,20,.08);margin:26px 0;position:relative}
-.ticket>div{padding:24px}
-.ticket>div+div{border-inline-start:2px dashed var(--line)}
-.ticket .big{font:700 2.4rem var(--head);color:var(--terra);line-height:1}
-.ticket .big.teal{color:var(--teal)}
-.ticket small{display:block;font:500 .9rem var(--head);color:var(--muted);margin-top:6px}
-@media (max-width:560px){.ticket{grid-template-columns:1fr}.ticket>div+div{border-inline-start:0;border-top:2px dashed var(--line)}}
-dl.facts{display:grid;grid-template-columns:auto 1fr;gap:10px 20px;margin:0}
-dl.facts dt{font:600 .95rem var(--head);color:var(--espresso)}
+/* boat (price) */
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:0 0 30px}
+.stat{background:var(--white);border-radius:var(--r-l);padding:24px 26px}
+.stat .big{display:block;font:800 clamp(2.4rem,5vw,3.4rem)/1 var(--head);color:var(--terra)}
+.stat .big.teal{color:var(--teal)}
+.stat small{display:block;font:500 1rem var(--head);color:var(--muted);margin-top:10px}
+.timeslabel{font:600 1.1rem var(--head);color:var(--ink);margin:0 0 12px}
+.times{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:0;margin:0 0 30px}
+.times li{text-align:center;font:700 clamp(1.5rem,4.6vw,2.1rem) var(--head);color:var(--teal-ink);background:var(--mint);border-radius:999px;padding:12px 4px;font-variant-numeric:tabular-nums}
+dl.facts{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px 24px;margin:0 0 28px;padding:22px 0;border-block:1px solid var(--line)}
+dl.facts dt{font:600 1rem/1.8 var(--head);color:var(--ink)}
 dl.facts dd{margin:0}
-.copymsg{direction:ltr;text-align:left;background:var(--mint);border-radius:18px;padding:18px 20px;font:500 .95rem/1.6 var(--head);color:#1f4f4a}
-.navbox{background:var(--espresso);color:#F4EBE2;border-radius:34px;padding:34px;margin:56px 0}
-.navbox h2{color:#fff}
-.steps{list-style:none;padding:0;counter-reset:s}
-.steps li{counter-increment:s;position:relative;padding-inline-start:58px;margin-bottom:18px;min-height:40px}
-.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:-2px;width:42px;height:42px;border-radius:14px 50% 50% 50%;background:var(--mango);color:var(--espresso);display:grid;place-items:center;font:700 1.1rem var(--head)}
-.navbox .hand{color:var(--mango);font-size:1.6rem}
-.check{list-style:none;padding:0}
-.check li{position:relative;padding-inline-start:40px;margin-bottom:12px}
-.check li::before{content:"";position:absolute;inset-inline-start:0;top:6px;width:22px;height:22px;border:2.5px solid var(--teal);border-radius:6px 8px 5px 7px;transform:rotate(-3deg)}
-.share{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
-.sign{text-align:center;margin:60px 0 0}
-mark.fill{background:#FFE39A;color:#4a3300;font-weight:700;padding:0 4px;border-radius:5px;direction:ltr;unicode-bidi:isolate}
-.sunset{display:flex;gap:16px;align-items:flex-start;background:var(--lotus);border-radius:24px;padding:20px 22px;margin:26px 0 0;color:var(--espresso)}
-.sunset b{font:600 1.1rem var(--head);display:block;margin-bottom:8px}
-.sunrow{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font:500 .95rem var(--head)}
-.sunrow input{min-height:44px;border:0;border-radius:12px;padding:0 12px;font:500 1rem var(--head);background:var(--paper);box-shadow:inset 0 0 0 2px var(--line)}
-#sunOut{margin:8px 0 0;font:500 1rem var(--head)}
-#sunOut strong{color:var(--terra-ink)}
-.more{margin:70px 0 0;padding:0}
-#g-check{margin-top:70px}
-.cat{margin:34px 0 12px}.cat .hand{font-size:1.9rem}
-.places{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
-.places.one{grid-template-columns:1fr}
-.place{background:var(--paper);border-radius:22px;padding:20px;box-shadow:0 8px 22px rgba(60,40,20,.07);border-top:6px solid var(--c);display:flex;flex-direction:column;gap:8px}
-.place.c-terra{--c:var(--terra)}.place.c-mango{--c:var(--mango)}.place.c-teal{--c:var(--teal)}
-.place h4{margin:0;font:600 1.15rem/1.25 var(--head);color:var(--espresso)}
-.place h4 [lang=th]{display:block;font:400 .9rem 'Frank Ruhl Libre',sans-serif;color:var(--muted)}
-.place p{margin:0;font-size:1rem;line-height:1.6}
-.pmeta{display:flex;flex-wrap:wrap;gap:6px}
-.pmeta>span{font:500 .82rem var(--head);background:var(--sand);padding:3px 10px;border-radius:999px}
-.kind{align-self:flex-start;font:600 .78rem var(--head);background:var(--mint);color:var(--teal);padding:3px 10px;border-radius:999px}
-.place .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
-.place>.btn{align-self:flex-start;margin-top:auto}
-.btn.sm{min-height:44px;padding:8px 18px;font-size:.92rem}
-.editor{margin:50px 0 0;background:#fff6cc;border-radius:14px;padding:12px 16px;font:500 .88rem/1.6 system-ui,sans-serif;color:#5c4a00}
-.editor summary{cursor:pointer;font-weight:700}
-.sign .hand{font-size:2.6rem;display:block}
+.sunset{display:flex;gap:16px;align-items:center;background:var(--white);border-radius:var(--r-m);padding:16px 20px;color:var(--ink)}
+.sunset b{font:600 1.08rem/1.4 var(--head)}
+.sunset svg{flex:none}
+.boatgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,5vw,70px);align-items:center}
+@media (max-width:900px){.boatgrid{grid-template-columns:1fr}}
+.copywrap{margin-top:44px}
+.copywrap .hand{font-size:1.9rem;color:var(--teal)}
+.copymsg{direction:ltr;text-align:left;background:var(--white);border-radius:var(--r-m);padding:20px 22px;font:400 1.02rem/1.7 var(--head);color:#22403b;border-inline-start:0;box-shadow:inset 0 0 0 1.5px var(--mint)}
+mark.fill{background:var(--sun);color:#4a3300;font-weight:700;padding:0 4px;border-radius:5px;direction:ltr;unicode-bidi:isolate}
+.copywrap .row{margin-top:16px}
 
-.hero-ph{background-position:center 30%}
-.timeslabel{font:600 1rem var(--head);margin:0 0 10px;color:var(--espresso)}
-.times{list-style:none;display:flex;gap:12px;padding:0;margin:0 0 24px}
-.times li{flex:1;text-align:center;font:700 clamp(1.5rem,6vw,2.1rem) var(--head);color:var(--teal);background:var(--mint);border-radius:999px;padding:10px 4px}
-.sunset{align-items:center}.sunset b{margin:0}.sunset svg{flex:none}
-.duo{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:34px 0 10px;align-items:start}
-.duo figure{margin:0}
-.duo img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;display:block}
-.duo .a img{border-radius:160px 160px 22px 22px}
-.duo .b{margin-top:44px}.duo .b img{border-radius:22px 22px 160px 22px}
-.banner{width:100%;height:340px;object-fit:cover;object-position:center 55%;border-radius:200px 200px 26px 26px;display:block;margin:22px 0 6px}
-.night{position:relative;background:linear-gradient(160deg,#2b2447,#4a3358);color:#F6EEF7;border-radius:34px;padding:34px}
-.night h2{color:#fff;margin-bottom:12px}
-.night h4{margin:0 0 4px;font:600 1.2rem var(--head)}
-.night h4 [lang=th]{display:block;font:400 .95rem 'Frank Ruhl Libre',sans-serif;opacity:.75}
-.night .hand{color:var(--mango);font-size:1.8rem}
-.night .moon{position:absolute;top:24px;inset-inline-end:26px}
-.places.two{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
-.wa{display:flex;gap:24px;align-items:center;background:var(--lotus);border-radius:34px;padding:26px;margin-top:44px}
-.wa img{width:150px;height:150px;border-radius:50%;object-fit:cover;border:6px solid #fff;flex:none}
-.wa h2{font-size:1.6rem;margin-bottom:10px}
-.btn.wabtn{background:#1c7d57}.btn.wabtn:hover{background:#145f42}
-.wanum{margin:8px 0 0;font:500 .95rem var(--head);color:var(--muted)}
-.logo{color:var(--espresso)}
-@media (max-width:560px){.wa{flex-direction:column;text-align:center}.night{padding:28px 22px}.night .moon{width:46px;height:46px}.duo{gap:10px}.banner{height:300px}}
-.toc{top:0}
-section.more{scroll-margin-top:70px}
-[id^=g-]{scroll-margin-top:70px}
-footer .logo{color:#fff}</style>
+/* arrive (dark) */
+.dark{background:var(--ink);color:#EDE5DC;border-radius:var(--r-xl)}
+.dark h2{color:#fff}
+.arrive{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px);align-items:start;padding:clamp(30px,5vw,64px)}
+.arrive .hand{font-size:2rem;color:var(--mango);display:block;margin-bottom:4px}
+.steps{list-style:none;padding:0;margin:0;counter-reset:s;display:grid;gap:12px}
+.steps li{counter-increment:s;position:relative;padding:18px 20px;padding-inline-start:76px;min-height:44px;background:rgba(255,255,255,.06);border-radius:var(--r-m);color:#F4ECE3}
+.steps li::before{content:counter(s);position:absolute;inset-inline-start:18px;top:14px;width:44px;height:44px;border-radius:50%;background:var(--mango);color:var(--ink);display:grid;place-items:center;font:700 1.15rem var(--head)}
+@media (max-width:820px){.arrive{grid-template-columns:1fr}}
+
+/* more in market: spots */
+.split-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:end}
+@media (max-width:820px){.split-head{grid-template-columns:1fr}}
+.spot{display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:clamp(24px,5vw,64px);align-items:start;padding-top:clamp(48px,7vw,88px)}
+.spot.flip{grid-template-columns:minmax(0,1.22fr) minmax(0,.78fr)}
+.spot.flip .media{order:2}
+.spot .media{position:sticky;top:96px}
+.spot .media img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:var(--r-l)}
+.spot.solo{grid-template-columns:1fr}
+.spot.solo>div{grid-column:1;max-width:720px}
+.cat{display:flex;align-items:center;gap:14px;margin:0 0 8px}
+.cat .ib{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;flex:none}
+.cat .ib .ico{width:28px;height:28px}
+.cat h3{margin:0;font-size:clamp(1.6rem,2.6vw,2rem)}
+.c-terra .ib{background:#F8DED3;color:var(--terra-ink)}
+.c-mango .ib{background:var(--sun);color:#7a5208}
+.c-teal .ib{background:var(--mint);color:var(--teal-ink)}
+@media (max-width:820px){.spot,.spot.flip{grid-template-columns:1fr}.spot .media,.spot.flip .media{order:-1;position:static}.spot .media img{aspect-ratio:1}.spot.solo>div{grid-column:1}}
+
+/* place rows (reusable) */
+.places{list-style:none;margin:0;padding:0}
+.place{padding:24px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 20px;align-items:start}
+.place:first-child{padding-top:14px}
+.place h4{margin:0;font-size:1.3rem;grid-column:1}
+.place p{margin:4px 0 8px;grid-column:1/-1;font-size:1.06rem;line-height:1.7}
+.place .pmeta{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px}
+.place .pmeta>span{font:500 .88rem var(--head);background:var(--stone);color:var(--body);padding:4px 12px;border-radius:999px}
+.place .go{grid-column:2;grid-row:1;align-self:center}
+.go{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:6px 16px 6px 8px;border-radius:999px;background:var(--stone);text-decoration:none;font:600 .95rem var(--head);color:var(--ink);transition:background .2s}
+.go:hover{background:var(--stone-2)}
+.go .pin{width:30px;height:30px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center}
+.go .pin .ico{width:17px;height:17px;stroke-width:2}
+.place .links{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.kind{justify-self:start;align-self:flex-start;font:600 .82rem var(--head);background:var(--mint);color:var(--teal-ink);padding:3px 12px;border-radius:999px;margin-bottom:6px}
+
+/* night */
+.night{position:relative;overflow:hidden;background:linear-gradient(270deg,rgba(35,30,58,.94) 0%,rgba(35,30,58,.82) 42%,rgba(35,30,58,.3) 100%),var(--bg,none) center 45%/cover,var(--night);color:#EFE8F5;border-radius:var(--r-xl);padding:clamp(34px,6vw,72px)}
+.night .in{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:30px;align-items:center;position:relative}
+.night h2{color:#fff}
+.night h4{color:#fff;font-size:1.4rem;margin:0 0 6px}
+.night .hand{color:var(--mango);font-size:2.1rem;display:block;margin-bottom:6px}
+.night .stars{position:absolute;inset:0;pointer-events:none;opacity:.8}
+.night.photo .moon{display:none}
+.night .moon{width:clamp(90px,14vw,150px);height:auto}
+.night .go{background:rgba(255,255,255,.12);color:#fff}
+.night .go:hover{background:rgba(255,255,255,.2)}
+.night .go .pin{background:var(--mango);color:var(--ink)}
+@media (max-width:640px){.night .in{grid-template-columns:1fr}.night .moon{position:absolute;top:-10px;inset-inline-end:-6px;width:80px}}
+
+/* outlets */
+.outlets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.outlet{background:linear-gradient(180deg,rgba(16,58,53,.18) 0%,rgba(16,58,53,.35) 30%,rgba(16,58,53,.88) 58%,rgba(16,58,53,.96) 100%),var(--bg) center top/cover,var(--teal-ink);color:#E6F2EF;border-radius:var(--r-l);padding:clamp(22px,3vw,32px);padding-top:clamp(150px,16vw,210px);display:flex;flex-direction:column;gap:6px;min-height:460px}
+.outlet h4{color:#fff}.outlet .kind{background:rgba(255,255,255,.16);color:#fff}
+.outlet .ib{width:56px;height:56px;border-radius:50%;background:var(--white);display:grid;place-items:center;color:var(--teal-ink);margin-bottom:10px}
+.outlet .ib .ico{width:30px;height:30px}
+.outlet h4{font-size:1.35rem;margin:0}
+.outlet p{margin:4px 0 14px}
+.outlet .links{margin-top:auto;display:flex;flex-wrap:wrap;gap:8px}
+.outlet .go{background:var(--white)}.outlet .ib{background:rgba(255,255,255,.92)}
+@media (max-width:700px){.outlets{grid-template-columns:1fr}}
+
+/* checklist */
+.check{list-style:none;padding:0;margin:0 0 26px;display:grid;gap:10px}
+.check li{position:relative;padding:16px 20px 16px 20px;padding-inline-start:60px;background:var(--stone);border-radius:var(--r-m)}
+.check li::before{content:"";position:absolute;inset-inline-start:20px;top:19px;width:24px;height:24px;border-radius:7px;background:var(--white) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231E766C' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/16px no-repeat;box-shadow:inset 0 0 0 2px var(--teal)}
+
+/* ask (author card) */
+.ask{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(20px,4vw,44px);align-items:center;background:var(--mint);border-radius:var(--r-xl);padding:clamp(26px,4vw,48px);margin-top:56px}
+.ask img{width:clamp(130px,18vw,190px);aspect-ratio:1;object-fit:cover;border-radius:50%;object-position:center 30%}
+.ask .eyebrow{color:var(--teal-ink)}
+.ask h2{margin-bottom:16px}
+.wanum{display:block;margin:12px 0 0;font:500 1rem var(--head);color:var(--teal-ink)}
+@media (max-width:560px){.ask{grid-template-columns:1fr;text-align:center;justify-items:center}.ask .eyebrow::before{display:none}}
+/* gallery (reusable) */
+.gallery{margin-top:clamp(48px,6vw,72px)}
+.galhead{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:18px}
+.galhead h2{margin:0}
+.arrows{display:flex;gap:10px}
+.round{width:48px;height:48px;border-radius:50%;border:0;background:var(--ink);color:#fff;display:grid;place-items:center;cursor:pointer;transition:background .2s,opacity .2s}
+.round:hover{background:#000}.round:disabled{opacity:.3;cursor:default}
+.galtrack{list-style:none;margin:0;padding:0 0 10px;display:grid;grid-auto-flow:column;grid-auto-columns:clamp(220px,28vw,320px);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:thin}
+.galtrack li{scroll-snap-align:start}
+.galtrack img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:var(--r-m)}
+@media (max-width:600px){.galtrack{grid-auto-columns:78%}}
+.sign{text-align:center;margin:56px 0 0}
+.sign .hand{font-size:2.8rem;color:var(--terra)}
+
+footer{margin-top:clamp(70px,9vw,110px);background:var(--ink);color:#D8CABE;padding:56px 0 44px;border-radius:var(--r-xl) var(--r-xl) 0 0}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:18px}
+footer .logo{color:#fff}
+footer p{margin:0;font:500 1rem var(--head)}
+@media (max-width:820px){.route{grid-template-columns:1fr}.route figure{position:static;order:-1}.route figure img{aspect-ratio:1}}
+@media (max-width:600px){.night.photo{background:linear-gradient(180deg,rgba(35,30,58,.55),rgba(35,30,58,.9) 45%),var(--bg) center top/cover,var(--night)}}
+</style>
 </head>
 <body>
+<a class="skip" href="#content">דלגו לתוכן</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-tip" viewBox="0 0 32 32"><path d="M16 4.5l2.7 6.3 6.8.6-5.2 4.5 1.6 6.7L16 19l-5.9 3.6 1.6-6.7-5.2-4.5 6.8-.6z"/><path d="M6 27.5c3-1.3 6.2-1.3 9.4 0s6.4 1.3 10.6-.4"/></symbol>
+  <symbol id="i-route" viewBox="0 0 32 32"><circle cx="8" cy="24" r="3"/><path d="M24 13.5c-2.6 0-4.6-2-4.6-4.6S21.4 4.3 24 4.3s4.6 2 4.6 4.6c0 3.5-4.6 8.6-4.6 8.6"/><circle cx="24" cy="9" r="1.4"/><path d="M11 24h5.5a3.5 3.5 0 0 0 0-7h-3a3.5 3.5 0 0 1 0-7H17" stroke-dasharray="2.5 3"/></symbol>
+  <symbol id="i-boat" viewBox="0 0 32 32"><path d="M4 18h24l-3.2 5.4a2 2 0 0 1-1.7 1H8.9a2 2 0 0 1-1.7-1z"/><path d="M9 18v-3.2c0-.8.7-1.5 1.5-1.5h3"/><path d="M19.5 14.5l1.6-3.2 1.4 1.4 1.4-2 .6 3.8"/><path d="M19 18c0-2 1.6-3.6 3.6-3.6S26 16 26 18"/><path d="M3 28c2 0 2-1.2 4-1.2s2 1.2 4 1.2 2-1.2 4-1.2 2 1.2 4 1.2 2-1.2 4-1.2 2 1.2 4 1.2"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 32 32"><path d="M16 28s-9-8.4-9-15a9 9 0 0 1 18 0c0 6.6-9 15-9 15z"/><circle cx="16" cy="13" r="3.3"/></symbol>
+  <symbol id="i-market" viewBox="0 0 32 32"><path d="M5 12l2.2-6h17.6L27 12"/><path d="M5 12c0 1.9 1.6 3.3 3.5 3.3S12 13.9 12 12c0 1.9 1.6 3.3 3.5 3.3h1c1.9 0 3.5-1.4 3.5-3.3 0 1.9 1.6 3.3 3.5 3.3S27 13.9 27 12"/><path d="M7 15.2V27h18V15.2"/><path d="M13 27v-6.5h6V27"/></symbol>
+  <symbol id="i-moon" viewBox="0 0 32 32"><path d="M20.5 5.5A11 11 0 1 0 26.8 20 9 9 0 0 1 20.5 5.5z"/><path d="M25 5v3M23.5 6.5h3"/><path d="M28 12.5v2M27 13.5h2"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 32 32"><path d="M6.5 11h19l-1.3 15.2a2 2 0 0 1-2 1.8H9.8a2 2 0 0 1-2-1.8z"/><path d="M11.5 14v-4a4.5 4.5 0 0 1 9 0v4"/></symbol>
+  <symbol id="i-check" viewBox="0 0 32 32"><rect x="7" y="5.5" width="18" height="22.5" rx="3"/><path d="M12.5 5.5V4h7v1.5"/><path d="M11.5 13.5l1.8 1.8 3.2-3.3M11.5 21l1.8 1.8 3.2-3.3M19 14h2.5M19 21.5h2.5"/></symbol>
+  <symbol id="i-brush" viewBox="0 0 32 32"><path d="M27 5.5L15 17.5"/><path d="M14.8 17.6c-2.6-.6-5 1-5.3 3.8-.2 2.3-1.4 3.5-3.5 4 4.5 1.8 9.5.4 10.6-3.4.5-1.8.2-3.6-1.8-4.4z"/><path d="M21 7l4 4"/></symbol>
+  <symbol id="i-bowl" viewBox="0 0 32 32"><path d="M4.5 15.5h23a11.5 11.5 0 0 1-23 0z"/><path d="M12 27h8"/><path d="M11 11.5c0-2 1.5-2.2 1.5-4.2M16 11.5c0-2 1.5-2.2 1.5-4.2M21 11.5c0-2 1.5-2.2 1.5-4.2"/></symbol>
+  <symbol id="i-shrine" viewBox="0 0 32 32"><path d="M4 10.5c4 .9 8 1.3 12 1.3s8-.4 12-1.3"/><path d="M7 11.3V27M25 11.3V27"/><path d="M5.5 16h21"/><path d="M16 4.5l2.3 3.3h-4.6z"/><path d="M12 27v-6h8v6"/><path d="M4 27.5h24"/></symbol>
+  <symbol id="i-go" viewBox="0 0 24 24"><path d="M12 21s-6.5-6-6.5-10.8a6.5 6.5 0 0 1 13 0C18.5 15 12 21 12 21z"/><circle cx="12" cy="10" r="2.2"/></symbol>
+  <symbol id="i-web" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.6 2.4 3.6 5.2 3.6 8.5s-1 6.1-3.6 8.5c-2.6-2.4-3.6-5.2-3.6-8.5s1-6.1 3.6-8.5z"/></symbol>
+</svg>
+
+<nav class="minibar" id="minibar" aria-label="ניווט מהיר צף">
+  <div class="wrap" id="minilinks"></div>
+</nav>
+
 <main id="guide">
-  <div class="gtop"><div class="wrap">
-    <div class="top"><span class="logo"><b>Thailand</b><i>as is</i></span></div>
-    <div class="ghero">
+  <header class="wrap">
+    <div class="top"><span class="logo"><b>Thailand</b><i>as is</i></span><a class="handle ltr" href="https://www.instagram.com/omri.aviam/" rel="noopener">@omri.aviam</a></div>
+    <div class="hero">
+      <div class="copy">
+        <ul class="pills" aria-label="תגיות"><li class="pill">מסלול</li><li class="pill">בנגקוק</li></ul>
+        <h1>שייט החתולים בשוק הואה טאקה</h1>
+        <p class="sub">24 השעות האחרונות שלכם בתאילנד <span class="hand">בלי לחזור למרכז בנגקוק</span></p>
+        <p class="lead">שוק בן יותר ממאה שנה, שייט עם חתולים בשקיעה, אוכל רחוב מקומי, לינה על התעלה, ואפילו קניות אחרונות לפני הטיסה.</p>
+        <div class="meta"><span class="pill sun">חצי יום</span><span class="pill sun" style="margin:0">לילה לפני טיסה</span><span>עודכן 10.12.2026</span></div>
+        <a class="btn terra" href="#g-tip">טיפ הזהב ↓</a>
+      </div>
+      <figure class="blob">
+        <img src="img/hero.jpg" width="1080" height="1500" alt="עמרי בשייט עם חתולה על הכתף" fetchpriority="high">
+        <figcaption class="tag"><svg class="ico" style="width:26px;height:26px;color:var(--terra)" aria-hidden="true"><use href="#i-pin"/></svg><span><span class="ltr">Hua Takhe</span><small>שוק על התעלה, ליד <span class="ltr">BKK</span></small></span></figcaption>
+      </figure>
+    </div>
+  </header>
+
+  <div class="wrap" id="content">
+    <nav class="toc" id="toc" aria-labelledby="toc-h">
+      <h2 id="toc-h">במדריך הזה</h2>
+      <ol id="toclist"></ol>
+    </nav>
+  </div>
+
+  <!-- tip -->
+  <section class="sec" style="padding-bottom:0">
+    <div class="wrap">
+      <aside class="tip" id="g-tip" aria-labelledby="h-tip">
+        <div class="txt">
+          <span class="hand">טיפ הזהב שלי</span>
+          <h2 id="h-tip">תשמרו את זה ללילה האחרון</h2>
+          <p>טסים חזרה משדה התעופה הגדול של <span class="ltr">Suvarnabhumi</span>? שמרו את שייט החתולים ליום שלפני הטיסה, ושנו באותו בית הארחה. תסיימו את הטיול בשוק על המים, ולמחרת תהיו קרובים הרבה יותר לשדה.</p>
+          <p><strong>והבונוס: השייט כלול במחיר הלינה.</strong> למבקר הוא עולה 300 באט. זה לא אומר שהלינה חינם, אז השוו את מחיר החדר הכולל.</p>
+          <p class="note">מתאים ל־<span class="ltr">BKK</span> בלבד, לא ל־<span class="ltr">DMK</span>.</p>
+          <a class="btn" href="https://www.facebook.com/siyaekhuatakhe" rel="noopener">בדקו זמינות ושאלו על השייט</a>
+        </div>
+        <div class="tipimg"><img src="img/guesthouse.jpg" width="900" height="900" loading="lazy" alt="בית ההארחה, בית עץ אדום מעל התעלה בשוק Hua Takhe"></div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- route -->
+  <section class="sec" id="g-route" aria-labelledby="h-route">
+    <div class="wrap route">
       <div>
-        <p class="eyebrow">מסלול · בנגקוק</p>
-        <h1>24 השעות האחרונות שלכם בתאילנד</h1>
-        <p class="hand" style="font-size:1.9rem;margin:0 0 12px">בלי לחזור למרכז בנגקוק</p>
-        <p>שוק בן יותר ממאה שנה, שייט עם חתולים בשקיעה, אוכל רחוב מקומי, לינה על התעלה, ואפילו קניות אחרונות לפני הטיסה.</p>
-        <div class="meta"><span class="tag">חצי יום</span><span class="tag">לילה לפני טיסה</span><span>עודכן 10.12.2026</span><span class="ltr">@omri.aviam</span></div>
-        <a class="btn" href="#g-tip">טיפ הזהב ↓</a>
+        <p class="eyebrow">המסלול</p>
+        <h2 id="h-route">איך נראה היום</h2>
+        <ul class="timeline">
+          <li class="opt"><span class="dot" aria-hidden="true"></span><b><span class="ltr">10:00–13:30</span><span class="pill">אופציונלי</span></b><p>קניות באחד משני האאוטלטים. <a class="u" href="#g-shop">לאאוטלטים ↓</a></p></li>
+          <li><span class="dot" aria-hidden="true"></span><b class="ltr">14:30–15:30</b><p>מגיעים לשוק <span class="ltr">Hua Takhe</span>, צ'ק־אין אם לנים, שיטוט וקפה.</p></li>
+          <li><span class="dot" aria-hidden="true"></span><b class="ltr">16:00 / 16:40 / 17:20</b><p>שייט החתולים. הגיעו 20–30 דקות לפני.</p></li>
+          <li class="opt"><span class="dot" aria-hidden="true"></span><b>אחרי השייט<span class="pill">אופציונלי</span></b><p>ארוחת ערב בשוק הלילה. <a class="u" href="#g-night">לשוק הלילה ↓</a></p></li>
+        </ul>
       </div>
-      <div class="photo img hero-ph" role="img" aria-label="עמרי בשייט עם חתולה על הכתף" style="background-image:url(img/hero.jpg)"></div>
-    </div></div>
-  <nav class="toc" aria-label="ניווט מהיר"><div class="wrap"><a href="#g-tip">טיפ הזהב</a><a href="#g-route">המסלול</a><a href="#g-boat">השייט</a><a href="#g-arrive">איפה לרדת</a><a href="#g-more">עוד בשוק</a><a href="#g-night">שוק לילה</a><a href="#g-shop">שופינג</a><a href="#g-check">צ'ק־ליסט</a></div></nav>
-
-  <article class="wrap"><div class="col">
-    <aside class="tipnote" id="g-tip">
-      <span class="hand">טיפ הזהב שלי</span>
-      <h2>תשמרו את זה ללילה האחרון</h2>
-      <p>טסים חזרה משדה התעופה הגדול של <span class="ltr">Suvarnabhumi</span>? שמרו את שייט החתולים ליום שלפני הטיסה, וישנו באותו בית הארחה. תסיימו את הטיול בשוק על המים, ולמחרת תהיו קרובים הרבה יותר לשדה.</p>
-      <p><strong>והבונוס: השייט כלול במחיר הלינה.</strong> למבקר הוא עולה 300 באט. זה לא אומר שהלינה חינם, אז השוו את מחיר החדר הכולל.</p>
-      <p class="note">מתאים ל־<span class="ltr">BKK</span> בלבד, לא ל־<span class="ltr">DMK</span>.</p>
-      <a class="btn" href="https://www.facebook.com/siyaekhuatakhe" rel="noopener">בדקו זמינות ושאלו על השייט</a>
-    </aside>
-
-    <p class="eyebrow" id="g-route">המסלול</p>
-    <h2>איך נראה היום</h2>
-    <ul class="timeline">
-      <li class="opt"><b class="ltr">10:00–13:30</b>אופציונלי: קניות באחד משני האאוטלטים. <a href="#g-shop">לאאוטלטים ↓</a></li>
-      <li><b class="ltr">14:30–15:30</b>מגיעים לשוק <span class="ltr">Hua Takhe</span>, צ'ק־אין אם לנים, שיטוט וקפה.</li>
-      <li><b class="ltr">16:00 / 16:40 / 17:20</b>שייט החתולים. הגיעו 20–30 דקות לפני.</li>
-      <li class="opt"><b>אחרי השייט</b>אופציונלי: ארוחת ערב בשוק הלילה. <a href="#g-night">לשוק הלילה ↓</a></li>
-    </ul>
-
-    <p class="eyebrow" id="g-boat" style="margin-top:56px">השייט</p>
-    <h2>מחיר והזמנה</h2>
-    <div class="ticket">
-      <div><span class="big">300 ฿</span><small>לאדם, למי שלא לן במקום</small></div>
-      <div><span class="big teal">כלול</span><small>לאורחי הלינה</small></div>
+      <figure>
+        <img src="img/route.jpg" width="900" height="900" loading="lazy" alt="מטיילים בסירה על התעלה, חתולה יושבת על כתפו של אחד מהם">
+      </figure>
     </div>
-    <p class="timeslabel">השיט מתקיים שלוש פעמים ביום, בשעות הערב:</p>
-    <ul class="times"><li class="ltr">16:00</li><li class="ltr">16:40</li><li class="ltr">17:20</li></ul>
-    <dl class="facts">
-      <dt>הזמנה</dt><dd>מראש, דרך עמוד הפייסבוק.</dd>
-      <dt>תשלום</dt><dd>בהגעה: מזומן, אשראי, <span class="ltr">Alipay</span>, <span class="ltr">WeChat Pay</span>.</dd>
-    </dl>
-    <aside class="sunset">
-      <svg width="46" height="46" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 34h36" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M14 34a10 10 0 0 1 20 0" fill="var(--mango)"/><path d="M24 12v6M10 20l4 4M38 20l-4 4" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M12 41h24" stroke="currentColor" stroke-width="3" stroke-linecap="round" opacity=".5"/></svg>
-      <b>לשיט הכי יפה, בחרו את שעת היציאה שלפני השקיעה.</b>
-    </aside>
-    <div class="duo">
-      <figure class="a"><img src="img/bow.jpg" width="1080" height="1350" loading="lazy" alt="שני חתולים על חרטום הסירה מול בתי העץ שעל התעלה"></figure>
-      <figure class="b"><img src="img/cat.jpg" width="1080" height="1350" loading="lazy" alt="חתולה לבנה עם עין כחולה ועין ירוקה בסירה"></figure>
+  </section>
+
+  <!-- mosaic -->
+  <div class="wrap" aria-hidden="false">
+    <div class="trio">
+      <figure><img src="img/whitecat.jpg" width="900" height="900" loading="lazy" alt="חתולה לבנה עם עין כחולה ועין ירוקה בסירה"></figure>
+      <figure><img src="img/sunset.jpg" width="900" height="900" loading="lazy" alt="חתול שחור על חרטום הסירה בשקיעה מעל התעלה"></figure>
+      <figure><img src="img/greycat.jpg" width="1000" height="1000" loading="lazy" alt="חתול אפור עם קולר אדום על חרטום הסירה, מביט על השוק"></figure>
     </div>
-    <p style="margin-top:30px"><span class="hand" style="font-size:1.5rem">להעתיק ולשלוח ↓</span></p>
-    <p class="note" style="margin:0 0 8px">החליפו את <mark class="fill ltr">[date]</mark> בתאריך המבוקש ואת <mark class="fill ltr">[number]</mark> במספר המשתתפים.</p>
-    <div class="copymsg" id="bookMsg">Hello! I'd like to book the cat boat ride on <mark class="fill">[date]</mark> for <mark class="fill">[number]</mark> people. What times are available, and how long is the ride? Could you please confirm the total price and the correct drop-off point? Thank you!</div>
-    <div class="share"><button class="btn soft" type="button" id="copyMsg">העתקת ההודעה</button><a class="btn" href="https://www.facebook.com/HuatakheCat" rel="noopener">הזמנת שייט</a></div>
+  </div>
 
-    <div class="navbox" id="g-arrive">
-      <span class="hand">חשוב!</span>
-      <h2>כאן בדיוק צריך לרדת</h2>
-      <p>אל תנווטו לפי שם בית הקפה אם אתם ברכב. הניווט עלול להוביל לסמטה צרה בלי חניה.</p>
-      <ol class="steps">
-        <li>סעו עד סוף הרחוב (כ־200 מטר), פנו ימינה והחנו.</li>
-        <li>חזרו ברגל בכיוון שממנו הגעתם וחצו את הגשר.</li>
-        <li>פנו ימינה והמשיכו כ־200 מטר. בית הקפה מימין, לפני גשר העץ.</li>
-      </ol>
-      <a class="btn" href="https://goo.gl/maps/KP952ghpSFrXQuAX9" rel="noopener">פתחו את נקודת ההורדה במפות</a>
+  <!-- boat -->
+  <section class="sec band curve" id="g-boat" aria-labelledby="h-boat" style="margin-top:clamp(56px,8vw,104px)">
+    <div class="wrap boatgrid">
+      <div>
+        <p class="eyebrow">השייט</p>
+        <h2 id="h-boat">מחיר והזמנה</h2>
+        <div class="stats">
+          <div class="stat"><span class="big">300 ฿</span><small>לאדם, למי שלא לן במקום</small></div>
+          <div class="stat"><span class="big teal">כלול</span><small>לאורחי הלינה</small></div>
+        </div>
+        <p class="timeslabel">השיט מתקיים שלוש פעמים ביום, בשעות הערב:</p>
+        <ul class="times"><li class="ltr">16:00</li><li class="ltr">16:40</li><li class="ltr">17:20</li></ul>
+        <dl class="facts">
+          <dt>הזמנה</dt><dd>מראש, דרך עמוד הפייסבוק.</dd>
+          <dt>תשלום</dt><dd>בהגעה: מזומן, אשראי, <span class="ltr">Alipay</span>, <span class="ltr">WeChat Pay</span>.</dd>
+        </dl>
+        <aside class="sunset">
+          <svg width="46" height="46" viewBox="0 0 48 48" aria-hidden="true"><path d="M6 34h36" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M14 34a10 10 0 0 1 20 0" fill="var(--mango)"/><path d="M24 12v6M10 20l4 4M38 20l-4 4" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path d="M12 41h24" stroke="currentColor" stroke-width="3" stroke-linecap="round" opacity=".5"/></svg>
+          <b>לשיט הכי יפה, בחרו את שעת היציאה שלפני השקיעה.</b>
+        </aside>
+      </div>
+      <div class="duo">
+        <figure><img src="img/bow.jpg" width="900" height="900" loading="lazy" alt="חתול על חרטום הסירה מול בתי העץ שעל התעלה"></figure>
+        <figure><img src="img/boatcats.jpg" width="900" height="900" loading="lazy" alt="שלושה חתולים על סירת השייט ליד המרפסות שעל התעלה"></figure>
+      </div>
     </div>
+    <div class="wrap">
+      <div class="copywrap col" style="margin-inline:0">
+        <p><span class="hand">להעתיק ולשלוח ↓</span></p>
+        <p class="note" style="margin:0 0 10px">החליפו את <mark class="fill ltr">[date]</mark> בתאריך המבוקש ואת <mark class="fill ltr">[number]</mark> במספר המשתתפים.</p>
+        <div class="copymsg" id="bookMsg">Hello! I'd like to book the cat boat ride on <mark class="fill">[date]</mark> for <mark class="fill">[number]</mark> people. What times are available, and how long is the ride? Could you please confirm the total price and the correct drop-off point? Thank you!</div>
+        <div class="row"><button class="btn light" type="button" id="copyMsg">העתקת ההודעה</button><a class="btn terra" href="https://www.facebook.com/HuatakheCat" rel="noopener">הזמנת שייט</a></div>
+      </div>
+    </div>
+  </section>
 
-    <section class="more" id="g-more" aria-labelledby="h-more">
-      <p class="eyebrow">יש עוד זמן?</p>
-      <h2 id="h-more">מה עוד שווה לעשות בשוק</h2>
-      <p class="note">כולם בשוק <span class="ltr">Hua Takhe</span> או ליד הכניסה אליו, במרחק הליכה.</p>
-      <img class="banner" src="img/alley.jpg" width="1080" height="1080" loading="lazy" alt="סמטה בין בתי עץ בשוק Hua Takhe">
+  <!-- arrive -->
+  <section class="band" style="padding-bottom:clamp(56px,8vw,104px)">
+    <div class="wrap">
+      <div class="dark arrive" id="g-arrive" aria-labelledby="h-arrive">
+        <div>
+          <span class="hand">חשוב!</span>
+          <h2 id="h-arrive">כאן בדיוק צריך לרדת</h2>
+          <p>אל תנווטו לפי שם בית הקפה אם אתם ברכב. הניווט עלול להוביל לסמטה צרה בלי חניה.</p>
+          <a class="btn terra" href="https://goo.gl/maps/KP952ghpSFrXQuAX9" rel="noopener"><svg class="ico" style="width:22px;height:22px" aria-hidden="true"><use href="#i-pin"/></svg>פתחו את נקודת ההורדה במפות</a>
+        </div>
+        <div>
+          <ol class="steps">
+            <li>סעו עד סוף הרחוב (כ־200 מטר), פנו ימינה והחנו.</li>
+            <li>חזרו ברגל בכיוון שממנו הגעתם וחצו את הגשר.</li>
+            <li>פנו ימינה והמשיכו כ־200 מטר. בית הקפה מימין, לפני גשר העץ.</li>
+          </ol>
+        </div>
+        
+      </div>
+    </div>
+  </section>
 
-      <h3 class="cat"><span class="hand">סדנאות ואמנות</span></h3>
-      <div class="places">
-        <article class="place c-terra"><h4>iJoi Studio <span lang="th">ไอจอย สตูดิโอ</span></h4><p>בופה ציור על קנבס מול התעלה. צבעים ומכחולים ללא הגבלה, ובלי לחץ של זמן.</p><div class="pmeta"><span>כ־199 ฿</span><span>ג׳–א׳ <span class="ltr">11:00–20:00</span></span></div><a class="btn soft sm" href="https://www.google.com/maps/search/?api=1&amp;query=ijoi%20studio&amp;query_place_id=ChIJw1EG2eVnHTERq6ZI_yEnVbg" rel="noopener">ניווט</a></article>
-        <article class="place c-terra"><h4>Memories’s Life Resin Art</h4><p>מחזיק מפתחות או תכשיט משרף ופרחים מיובשים, מזכרת שעושים בעצמכם.</p><div class="pmeta"><span>כ־150 ฿ ליצירה</span><span>שבת–ראשון <span class="ltr">10:00–18:00</span></span></div><a class="btn soft sm" href="https://www.google.com/maps/search/?api=1&amp;query=Memories%27s%20Life%20Resin%20Art%20Workshop&amp;query_place_id=ChIJh6W3NUtpHTERQOHq130fZq8" rel="noopener">ניווט</a></article>
-        <article class="place c-terra"><h4>Baan Ton Makham <span lang="th">บ้านต้นมะขาม</span></h4><p>מרכז קהילתי למלאכות מסורתיות: דגמי סירות, עפיפונים והכנת קינוחים.</p><div class="pmeta"><span>פעילות ומחיר בתיאום מראש</span><span>קהילת השוק: <a class="ltr" href="tel:+66837714111">083-771-4111</a></span></div><a class="btn soft sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%A1%E0%B8%B0%E0%B8%82%E0%B8%B2%E0%B8%A1&amp;query_place_id=ChIJBW1oKQBnHTERZYIaWeh_VPs" rel="noopener">ניווט</a></article>
+  <!-- more in market -->
+  <section class="sec" id="g-more" aria-labelledby="h-more">
+    <div class="wrap">
+      <div class="split-head">
+        <div>
+          <p class="eyebrow">יש עוד זמן?</p>
+          <h2 id="h-more">מה עוד שווה לעשות בשוק</h2>
+          <p class="note">כולם בשוק <span class="ltr">Hua Takhe</span> או ליד הכניסה אליו, במרחק הליכה.</p>
+        </div>
+        <div class="duo">
+          <figure><img src="img/canalhouses.jpg" width="900" height="900" loading="lazy" alt="בתי עץ ובתי קפה על כלונסאות לאורך התעלה"></figure>
+          <figure><img src="img/lane.jpg" width="900" height="900" loading="lazy" alt="סמטה צרה בין בתי עץ בשוק Hua Takhe"></figure>
+        </div>
       </div>
 
-      <h3 class="cat"><span class="hand">אוכל וקפה</span></h3>
-      <div class="places">
-        <article class="place c-mango"><h4>Phongjiwanich <span lang="th">พงษ์จิวานิช</span></h4><p>מאפייה משפחתית בת יותר מ־120 שנה. טעמו מאפה סיני מסורתי במילוי ביצים מלוחות, או את מאפה העלים הנדיר <span class="ltr">Khanom Bai Mai</span>.</p><div class="pmeta"><span>מדי יום <span class="ltr">08:00–18:00</span></span></div><a class="btn soft sm" href="https://www.google.com/maps/search/?api=1&amp;query=Phon%20Chiwanit%20Shop&amp;query_place_id=ChIJ45MHrTJmHTERevxBtklRljg" rel="noopener">ניווט</a></article>
-        <article class="place c-mango"><h4>Gouchan <span lang="th">โกวจัน</span></h4><p>מסעדה משפחתית ותיקה, ידועה בפאד תאי ובקינוח נדיר מגבעולי לוטוס אדום.</p><div class="pmeta"><span>מדי יום <span class="ltr">06:00–17:30</span></span></div><a class="btn soft sm" href="https://www.google.com/maps/search/?api=1&amp;query=Gouchan%20Hua%20Takhe%20Market&amp;query_place_id=ChIJYVy5WS1mHTERq9wKx7N-5Dw" rel="noopener">ניווט</a></article>
-        <article class="place c-mango"><h4>Smell Dream <span lang="th">กลิ่นฝัน</span></h4><p>קפה בהכנה ידנית בבית עץ על התעלה. חפשו את משקה פרחי האפונה הכחולה והליים, עם קרח בצורת תנין.</p><div class="pmeta"><span>מדי יום <span class="ltr">10:00–18:00</span></span></div><a class="btn soft sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E0%B8%81%E0%B8%A5%E0%B8%B4%E0%B9%88%E0%B8%99%E0%B8%9D%E0%B8%B1%E0%B8%99%20smell%20dream&amp;query_place_id=ChIJrSAVOphnHTER8mDaBQvg-k4" rel="noopener">ניווט</a></article>
+      <div class="spot c-terra">
+        <figure class="media" style="margin:0"><img src="img/ijoi.jpg" width="900" height="900" loading="lazy" alt="הסטודיו של iJoi Studio בשוק, עם השלט הצבעוני ועמדות הציור"></figure>
+        <div>
+          <div class="cat"><span class="ib"><svg class="ico" aria-hidden="true"><use href="#i-brush"/></svg></span><h3>סדנאות ואמנות</h3></div>
+          <ul class="places">
+            <li class="place"><h4>iJoi Studio</h4><a class="go" href="https://www.google.com/maps/search/?api=1&amp;query=ijoi%20studio&amp;query_place_id=ChIJw1EG2eVnHTERq6ZI_yEnVbg" rel="noopener"><span class="pin"><svg class="ico" aria-hidden="true"><use href="#i-go"/></svg></span>ניווט</a><p>בופה ציור על קנבס מול התעלה. צבעים ומכחולים ללא הגבלה, ובלי לחץ של זמן.</p><div class="pmeta"><span>כ־199 ฿</span><span>ג׳–א׳ <span class="ltr">11:00–20:00</span></span></div></li>
+            <li class="place"><h4>Memories’s Life Resin Art</h4><a class="go" href="https://www.google.com/maps/search/?api=1&amp;query=Memories%27s%20Life%20Resin%20Art%20Workshop&amp;query_place_id=ChIJh6W3NUtpHTERQOHq130fZq8" rel="noopener"><span class="pin"><svg class="ico" aria-hidden="true"><use href="#i-go"/></svg></span>ניווט</a><p>מחזיק מפתחות או תכשיט משרף ופרחים מיובשים, מזכרת שעושים בעצמכם.</p><div class="pmeta"><span>כ־150 ฿ ליצירה</span><span>שבת–ראשון <span class="ltr">10:00–18:00</span></span></div></li>
+            <li class="place"><h4>Baan Ton Makham</h4><a class="go" href="https://www.google.com/maps/search/?api=1&amp;query=%E0%B8%9A%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%A1%E0%B8%B0%E0%B8%82%E0%B8%B2%E0%B8%A1&amp;query_place_id=ChIJBW1oKQBnHTERZYIaWeh_VPs" rel="noopener"><span class="pin"><svg class="ico" aria-hidden="true"><use href="#i-go"/></svg></span>ניווט</a><p>מרכז קהילתי למלאכות מסורתיות: דגמי סירות, עפיפונים והכנת קינוחים.</p><div class="pmeta"><span>פעילות ומחיר בתיאום מראש</span><span>קהילת השוק: <a class="ltr" href="tel:+66837714111">083-771-4111</a></span></div></li>
+          </ul>
+        </div>
       </div>
 
-      <h3 class="cat"><span class="hand">פינה היסטורית</span></h3>
-      <div class="places one">
-        <article class="place c-teal"><h4>Pung Tao Kong Shrine <span lang="th">ศาลเจ้าปึงเถ่ากง</span></h4><p>לפי מסורת הקהילה, במקדש הסיני שמורה גולגולת התנין שנמצאה כשחפרו את התעלה, וממנה קיבל השוק את שמו. ליד הכניסה לשוק, בצד שוק <span class="ltr">Udomphon</span>.</p><a class="btn soft sm" href="https://www.google.com/maps/search/?api=1&amp;query=%E0%B8%A8%E0%B8%B2%E0%B8%A5%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B8%9B%E0%B8%B6%E0%B8%87%E0%B9%80%E0%B8%96%E0%B9%88%E0%B8%B2%E0%B8%81%E0%B8%87&amp;query_place_id=ChIJBUwlMwBnHTER_CP4DZm0OS8" rel="noopener">ניווט</a></article>
+      <div class="spot flip c-mango">
+        <figure class="media" style="margin:0"><img src="img/cafe.jpg" width="900" height="900" loading="lazy" alt="בר משקאות ופירות טריים באחד מבתי הקפה בשוק"></figure>
+        <div>
+          <div class="cat"><span class="ib"><svg class="ico" aria-hidden="true"><use href="#i-bowl"/></svg></span><h3>אוכל וקפה</h3></div>
+          <ul class="places">
+            <li class="place"><h4>Phongjiwanich</h4><a class="go" href="https://www.google.com/maps/search/?api=1&amp;query=Phon%20Chiwanit%20Shop&amp;query_place_id=ChIJ45MHrTJmHTERevxBtklRljg" rel="noopener"><span class="pin"><svg class="ico" aria-hidden="true"><use href="#i-go"/></svg></span>ניווט</a><p>מאפייה משפחתית בת יותר מ־120 שנה. טעמו מאפה סיני מסורתי במילוי ביצים מלוחות, או את מאפה העלים הנדיר <span class="ltr">Khanom Bai Mai</span>.</p><div class="pmeta"><span>מדי יום <span class="ltr">08:00–18:00</span></span></div></li>
+            <li class="place"><h4>Gouchan</h4><a class="go" href="https://www.google.com/maps/search/?api=1&amp;query=Gouchan%20Hua%20Takhe%20Market&amp;query_place_id=ChIJYVy5WS1mHTERq9wKx7N-5Dw" rel="noopener"><span class="pin"><svg class="ico" aria-hidden="true"><use href="#i-go"/></svg></span>ניווט</a><p>מסעדה משפחתית ותיקה, ידועה בפאד תאי ובקינוח נדיר מגבעולי לוטוס אדום.</p><div class="pmeta"><span>מדי יום <span class="ltr">06:00–17:30</span></span></div></li>
+            <li class="place"><h4>Smell Dream</h4><a class="go" href="https://www.google.com/maps/search/?api=1&amp;query=%E0%B8%81%E0%B8%A5%E0%B8%B4%E0%B9%88%E0%B8%99%E0%B8%9D%E0%B8%B1%E0%B8%99%20smell%20dream&amp;query_place_id=ChIJrSAVOphnHTER8mDaBQvg-k4" rel="noopener"><span class="pin"><svg class="ico" aria-hidden="true"><use href="#i-go"/></svg></span>ניווט</a><p>קפה בהכנה ידנית בבית עץ על התעלה. חפשו את משקה פרחי האפונה הכחולה והליים, עם קרח בצורת תנין.</p><div class="pmeta"><span>מדי יום <span class="ltr">10:00–18:00</span></span></div></li>
+          </ul>
+        </div>
       </div>
-    </section>
 
-    <section class="more night" id="g-night" aria-labelledby="h-night">
-      <svg class="moon" width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><path d="M42 8a24 24 0 1 0 14 38A20 20 0 0 1 42 8z" fill="var(--mango)"/><circle cx="52" cy="16" r="2.5" fill="#fff"/><circle cx="14" cy="12" r="1.8" fill="#fff"/><circle cx="58" cy="30" r="1.5" fill="#fff"/></svg>
-      <span class="hand">ובערב</span>
-      <h2 id="h-night">שוק הלילה</h2>
-      <h4>Suvarnabhumi Flea Market <span lang="th">ตลาดนัดสุวรรณภูมิ</span></h4>
-      <p>שוק ערב מקומי עם אוכל רחוב, בגדים ומוצרים זולים.</p>
-      <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Suvarnabhumi%20Flea%20Market&amp;query_place_id=ChIJAfBtYMpnHTERibeHyxxEQR0" rel="noopener">ניווט</a>
-    </section>
+      <div class="spot solo c-teal">
+        <div>
+          <div class="cat"><span class="ib"><svg class="ico" aria-hidden="true"><use href="#i-shrine"/></svg></span><h3>פינה היסטורית</h3></div>
+          <ul class="places">
+            <li class="place"><h4>Pung Tao Kong Shrine</h4><a class="go" href="https://www.google.com/maps/search/?api=1&amp;query=%E0%B8%A8%E0%B8%B2%E0%B8%A5%E0%B9%80%E0%B8%88%E0%B9%89%E0%B8%B2%E0%B8%9B%E0%B8%B6%E0%B8%87%E0%B9%80%E0%B8%96%E0%B9%88%E0%B8%B2%E0%B8%81%E0%B8%87&amp;query_place_id=ChIJBUwlMwBnHTER_CP4DZm0OS8" rel="noopener"><span class="pin"><svg class="ico" aria-hidden="true"><use href="#i-go"/></svg></span>ניווט</a><p>לפי מסורת הקהילה, במקדש הסיני שמורה גולגולת התנין שנמצאה כשחפרו את התעלה, וממנה קיבל השוק את שמו. ליד הכניסה לשוק, בצד שוק <span class="ltr">Udomphon</span>.</p></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    <section class="more" id="g-shop" aria-labelledby="h-shop">
-      <p class="eyebrow">בדרך לשדה</p>
-      <h2 id="h-shop">קניות: שני אאוטלטים</h2>
-      <p class="note">ליד שדה התעופה, צריך לנסוע אליהם מהשוק.</p>
-      <div class="places two">
-<article class="place c-teal"><span class="kind">אאוטלט</span><h4>Central Village Outlet</h4><p>מתחם אאוטלט פתוח ליד שדה התעופה: מותגים בינלאומיים, אופנה ומותגי יוקרה.</p><div class="links"><a class="btn soft sm" href="https://www.google.com/maps/search/?api=1&amp;query=Central%20Village%20Outlet&amp;query_place_id=ChIJDVO1Ob5dHTERexXu9EM9pcE" rel="noopener">ניווט</a><a class="btn soft sm" href="https://www.centralvillageoutlet.com/en/about-us" rel="noopener">אתר רשמי</a></div></article>
-        <article class="place c-teal"><span class="kind">אאוטלט</span><h4>Siam Premium Outlets Bangkok</h4><p>מתחם אאוטלט גדול עם מותגי ספורט, אופנה ופרימיום. שווה לבדוק מראש אילו מותגים מעניינים אתכם.</p><div class="links"><a class="btn soft sm" href="https://www.google.com/maps/search/?api=1&amp;query=Siam%20Premium%20Outlets%20Bangkok&amp;query_place_id=ChIJcQ3OT1ppHTER4-KgFGghqec" rel="noopener">ניווט</a><a class="btn soft sm" href="https://www.siampremiumoutlets.com/en/search" rel="noopener">אתר רשמי</a></div></article>
-              </div>
-    </section>
+  <!-- night -->
+  <section class="wrap" id="g-night" aria-labelledby="h-night">
+    <div class="night photo" style="--bg:url(img/flea.jpg)">
+      <svg class="stars" viewBox="0 0 800 300" preserveAspectRatio="none" aria-hidden="true"><g fill="#fff"><circle cx="60" cy="40" r="1.6"/><circle cx="150" cy="110" r="1.1"/><circle cx="260" cy="30" r="1.4"/><circle cx="420" cy="70" r="1"/><circle cx="520" cy="24" r="1.6"/><circle cx="610" cy="120" r="1.2"/><circle cx="720" cy="50" r="1.5"/><circle cx="350" cy="240" r="1.1"/><circle cx="90" cy="250" r="1.3"/><circle cx="680" cy="260" r="1"/></g></svg>
+      <div class="in">
+        <div>
+          <span class="hand">ובערב</span>
+          <h2 id="h-night">שוק הלילה</h2>
+          <h4>Suvarnabhumi Flea Market</h4>
+          <p>שוק ערב מקומי עם אוכל רחוב, בגדים ומוצרים זולים.</p>
+          <a class="go" href="https://www.google.com/maps/search/?api=1&amp;query=Suvarnabhumi%20Flea%20Market&amp;query_place_id=ChIJAfBtYMpnHTERibeHyxxEQR0" rel="noopener"><span class="pin"><svg class="ico" aria-hidden="true"><use href="#i-go"/></svg></span>ניווט</a>
+        </div>
+        <svg class="moon" viewBox="0 0 64 64" aria-hidden="true"><path d="M42 8a24 24 0 1 0 14 38A20 20 0 0 1 42 8z" fill="var(--mango)"/><circle cx="52" cy="16" r="2.5" fill="#fff"/><circle cx="14" cy="12" r="1.8" fill="#fff"/><circle cx="58" cy="30" r="1.5" fill="#fff"/></svg>
+      </div>
+    </div>
+  </section>
 
-    <p class="eyebrow" id="g-check">לפני שיוצאים</p>
-    <h2>צ'ק־ליסט</h2>
-    <ul class="check">
-      <li>הטיסה יוצאת מ־<span class="ltr">BKK</span>, לא מ־<span class="ltr">DMK</span>.</li>
-      <li>הזמנתם חדר ושייט, וקיבלתם אישור למחיר ולשעה.</li>
-      <li>שמרתם את נקודת ההורדה, לא רק את שם בית הקפה.</li>
-      <li>תיאמתם הסעה לשדה עם מרווח זמן מספק.</li>
-    </ul>
-    <div class="share"><button class="btn soft" type="button" id="shareBtn">שיתוף המדריך</button></div>
-    <div class="wa">
-      <img src="img/tabby.jpg" width="840" height="840" loading="lazy" alt="חתול יושב על דופן הסירה">
+  <!-- shopping -->
+  <section class="sec" id="g-shop" aria-labelledby="h-shop">
+    <div class="wrap">
+      <div class="head">
+        <p class="eyebrow">בדרך לשדה</p>
+        <h2 id="h-shop">קניות: שני אאוטלטים</h2>
+        <p class="note">ליד שדה התעופה, צריך לנסוע אליהם מהשוק.</p>
+      </div>
+      <div class="outlets">
+        <article class="outlet" style="--bg:url(img/central.jpg)"><span class="ib"><svg class="ico" aria-hidden="true"><use href="#i-bag"/></svg></span><span class="kind">אאוטלט</span><h4>Central Village Outlet</h4><p>מתחם אאוטלט פתוח ליד שדה התעופה: מותגים בינלאומיים, אופנה ומותגי יוקרה.</p><div class="links"><a class="go" href="https://www.google.com/maps/search/?api=1&amp;query=Central%20Village%20Outlet&amp;query_place_id=ChIJDVO1Ob5dHTERexXu9EM9pcE" rel="noopener"><span class="pin"><svg class="ico" aria-hidden="true"><use href="#i-go"/></svg></span>ניווט</a><a class="go" href="https://www.centralvillageoutlet.com/en/about-us" rel="noopener"><span class="pin"><svg class="ico" aria-hidden="true"><use href="#i-web"/></svg></span>אתר רשמי</a></div></article>
+        <article class="outlet" style="--bg:url(img/siam.jpg)"><span class="ib"><svg class="ico" aria-hidden="true"><use href="#i-bag"/></svg></span><span class="kind">אאוטלט</span><h4>Siam Premium Outlets Bangkok</h4><p>מתחם אאוטלט גדול עם מותגי ספורט, אופנה ופרימיום. שווה לבדוק מראש אילו מותגים מעניינים אתכם.</p><div class="links"><a class="go" href="https://www.google.com/maps/search/?api=1&amp;query=Siam%20Premium%20Outlets%20Bangkok&amp;query_place_id=ChIJcQ3OT1ppHTER4-KgFGghqec" rel="noopener"><span class="pin"><svg class="ico" aria-hidden="true"><use href="#i-go"/></svg></span>ניווט</a><a class="go" href="https://www.siampremiumoutlets.com/en/search" rel="noopener"><span class="pin"><svg class="ico" aria-hidden="true"><use href="#i-web"/></svg></span>אתר רשמי</a></div></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- checklist + ask -->
+  <section class="wrap" aria-labelledby="h-check">
+    <div class="col">
+      <p class="eyebrow" id="g-check">לפני שיוצאים</p>
+      <h2 id="h-check">צ'ק־ליסט</h2>
+      <ul class="check">
+        <li>הטיסה יוצאת מ־<span class="ltr">BKK</span>, לא מ־<span class="ltr">DMK</span>.</li>
+        <li>הזמנתם חדר ושייט, וקיבלתם אישור למחיר ולשעה.</li>
+        <li>שמרתם את נקודת ההורדה, לא רק את שם בית הקפה.</li>
+        <li>תיאמתם הסעה לשדה עם מרווח זמן מספק.</li>
+      </ul>
+      <div class="row"><button class="btn light" type="button" id="shareBtn">שיתוף המדריך</button></div>
+    </div>
+    <div class="ask">
+      <img src="img/omri.jpg" width="900" height="900" loading="lazy" alt="עמרי בסירה על התעלה עם חתולה על הכתף">
       <div>
         <h2>יש לכם שאלה?</h2>
-        <a class="btn wabtn" href="https://wa.me/972545460080" rel="noopener"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.3z"/><path d="M9 8.5c0 4 2.5 6.5 6.5 6.5l1-1.6-2.4-1.1-.9 1c-1.4-.6-2.2-1.500-2.8-2.800l1-.9L10.300 7.200z"/></svg>כתבו לי בוואטסאפ</a>
+        <a class="btn wa" href="https://wa.me/972545460080" rel="noopener"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.3z"/><path d="M9 8.5c0 4 2.5 6.5 6.5 6.5l1-1.6-2.4-1.1-.9 1c-1.4-.6-2.2-1.5-2.8-2.8l1-.9L10.3 7.2z"/></svg>כתבו לי בוואטסאפ</a>
         <p class="ltr wanum">+972 54-546-0080</p>
       </div>
     </div>
+    <div class="gallery" aria-labelledby="h-gal">
+      <div class="galhead"><h2 id="h-gal">עוד מהשוק</h2><div class="arrows"><button class="round" type="button" id="galPrev" aria-label="לתמונה הקודמת"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button><button class="round" type="button" id="galNext" aria-label="לתמונה הבאה"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button></div></div>
+      <ul class="galtrack" id="galTrack" tabindex="0" aria-label="גלריית תמונות, גללו הצידה"><li><img src="img/g-274.jpg" width="700" height="700" loading="lazy" alt="חנות ובית הארחה 274 בשוק"></li><li><img src="img/g-flowers.jpg" width="700" height="700" loading="lazy" alt="מיצב פרחים סגולים בשוק"></li><li><img src="img/g-umbrellas.jpg" width="700" height="700" loading="lazy" alt="מטריות ותפאורה צבעונית בסמטת השוק"></li><li><img src="img/g-ijoi.jpg" width="700" height="700" loading="lazy" alt="שלט הצבעים של iJoi Studio"></li><li><img src="img/g-onair.jpg" width="700" height="700" loading="lazy" alt="פינת רטרו עם טלוויזיה ישנה ושלט On Air"></li><li><img src="img/g-records.jpg" width="700" height="700" loading="lazy" alt="קיר תקליטים וקלידים באחת החנויות"></li><li><img src="img/g-bar.jpg" width="700" height="700" loading="lazy" alt="בר עץ באחד מבתי הקפה"></li><li><img src="img/g-tabby.jpg" width="700" height="700" loading="lazy" alt="חתול יושב על דופן הסירה"></li><li><img src="img/g-canal.jpg" width="700" height="700" loading="lazy" alt="התעלה ובתי העץ שלאורכה"></li><li><img src="img/g-deck.jpg" width="700" height="700" loading="lazy" alt="מרפסת עץ של בית קפה מעל התעלה"></li></ul>
+    </div>
     <div class="sign"><span class="hand">תהנו, עמרי</span></div>
-  </div></article>
+  </section>
 
   <footer>
-    <svg class="wv" viewBox="0 0 1440 42" preserveAspectRatio="none" aria-hidden="true"><path d="M0 42V22C300 0 600 0 900 18s400 20 540 4v20Z" fill="var(--espresso)"/></svg>
     <div class="wrap"><span class="logo"><b>Thailand</b><i>as is</i></span><p>תאילנד, כמו שהיא · <a href="https://www.instagram.com/omri.aviam/" class="ltr" rel="noopener">@omri.aviam</a></p></div>
   </footer>
 </main>
+
 <script>
-document.getElementById('copyMsg').addEventListener('click', async e => {
-  const b = e.currentTarget, t = document.getElementById('bookMsg').textContent.trim();
-  try { await navigator.clipboard.writeText(t); b.textContent = 'הועתק ✓'; }
-  catch { b.textContent = 'סמנו והעתיקו ידנית'; }
-  setTimeout(() => b.textContent = 'העתקת ההודעה', 2500);
-});
-document.getElementById('shareBtn').addEventListener('click', async e => {
-  const b = e.currentTarget, url = location.href.split('#')[0];
-  try {
-    if (navigator.share) await navigator.share({ title: document.title, url });
-    else { await navigator.clipboard.writeText(url); b.textContent = 'הקישור הועתק ✓'; setTimeout(() => b.textContent = 'שיתוף המדריך', 2500); }
-  } catch {}
-});
+{
+  const NAV = [
+    ['g-tip','טיפ הזהב','i-tip'],['g-route','המסלול','i-route'],['g-boat','השייט','i-boat'],['g-arrive','איפה לרדת','i-pin'],
+    ['g-more','עוד בשוק','i-market'],['g-night','שוק לילה','i-moon'],['g-shop','שופינג','i-bag'],['g-check',"צ'ק־ליסט",'i-check']
+  ];
+  const ic = id => `<svg class="ico" aria-hidden="true"><use href="#${id}"/></svg>`;
+  document.getElementById('toclist').innerHTML = NAV.map(([h,t,i]) => `<li><a href="#${h}"><span class="ib">${ic(i)}</span>${t}</a></li>`).join('');
+  document.getElementById('minilinks').innerHTML = NAV.map(([h,t,i]) => `<a href="#${h}" data-t="${h}">${ic(i)}${t}</a>`).join('');
+
+  const bar = document.getElementById('minibar'), toc = document.getElementById('toc');
+  const tocObs = new IntersectionObserver(([e]) => bar.classList.toggle('on', !e.isIntersecting && e.boundingClientRect.top < 0));
+  tocObs.observe(toc);
+  const links = [...bar.querySelectorAll('a')];
+  const spy = new IntersectionObserver(es => {
+    es.forEach(e => { if (e.isIntersecting) {
+      links.forEach(a => a.removeAttribute('aria-current'));
+      const a = links.find(a => a.dataset.t === e.target.id);
+      if (a) { a.setAttribute('aria-current','true'); a.scrollIntoView({block:'nearest',inline:'nearest'}); }
+    }});
+  }, {rootMargin:'-35% 0px -60% 0px'});
+  NAV.forEach(([h]) => { const el = document.getElementById(h); if (el) spy.observe(el); });
+
+  document.getElementById('copyMsg').addEventListener('click', async e => {
+    const b = e.currentTarget, t = document.getElementById('bookMsg').textContent.trim();
+    try { await navigator.clipboard.writeText(t); b.textContent = 'הועתק ✓'; }
+    catch { b.textContent = 'סמנו והעתיקו ידנית'; }
+    setTimeout(() => b.textContent = 'העתקת ההודעה', 2500);
+  });
+  document.getElementById('shareBtn').addEventListener('click', async e => {
+    const b = e.currentTarget, url = location.href.split('#')[0];
+    try {
+      if (navigator.share) await navigator.share({ title: document.title, url });
+      else { await navigator.clipboard.writeText(url); b.textContent = 'הקישור הועתק ✓'; setTimeout(() => b.textContent = 'שיתוף המדריך', 2500); }
+    } catch {}
+  });
+  const tr = document.getElementById('galTrack'), pv = document.getElementById('galPrev'), nx = document.getElementById('galNext');
+  const step = () => (tr.querySelector('li')?.offsetWidth || 300) + 14;
+  const go = d => tr.scrollBy({left: d * step(), behavior: 'smooth'}); // RTL: next = leftwards
+  nx.addEventListener('click', () => go(-1)); pv.addEventListener('click', () => go(1));
+  tr.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); } if (e.key === 'ArrowRight') { e.preventDefault(); go(1); } });
+  const upd = () => { const x = Math.abs(tr.scrollLeft), max = tr.scrollWidth - tr.clientWidth - 2; pv.disabled = x < 2; nx.disabled = x >= max; };
+  tr.addEventListener('scroll', upd, {passive:true}); window.addEventListener('resize', upd); upd();
+}
 </script>
 </body>
 </html>
