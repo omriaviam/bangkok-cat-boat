@@ -180,6 +180,8 @@ dl.facts dd{margin:0}
 .sunset b{font:600 1.08rem/1.4 var(--head)}
 .sunset svg{flex:none}
 .boatgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,5vw,70px);align-items:center}
+.boatpics .lead{grid-column:1/-1}.boatpics .lead img{border-radius:var(--r-l)}
+@media (min-width:901px){.boatpics{max-width:520px;justify-self:center;width:100%}}
 @media (max-width:900px){.boatgrid{grid-template-columns:1fr}}
 .copywrap{margin-top:44px}
 .copywrap .hand{font-size:1.9rem;color:var(--teal)}
@@ -407,7 +409,8 @@ footer p{margin:0;font:500 1rem var(--head)}
           <b>לשיט הכי יפה, בחרו את שעת היציאה שלפני השקיעה.</b>
         </aside>
       </div>
-      <div class="duo">
+      <div class="duo boatpics">
+        <figure class="lead"><img src="img/omriboat.jpg" width="900" height="900" loading="lazy" alt="עמרי בסירה על התעלה עם חתולה על הכתף"></figure>
         <figure><img src="img/bow.jpg" width="900" height="900" loading="lazy" alt="חתול על חרטום הסירה מול בתי העץ שעל התעלה"></figure>
         <figure><img src="img/boatcats.jpg" width="900" height="900" loading="lazy" alt="שלושה חתולים על סירת השייט ליד המרפסות שעל התעלה"></figure>
       </div>
@@ -540,7 +543,7 @@ footer p{margin:0;font:500 1rem var(--head)}
       <div class="row"><button class="btn light" type="button" id="shareBtn">שיתוף המדריך</button></div>
     </div>
     <div class="ask">
-      <img src="img/omri.jpg" width="900" height="900" loading="lazy" alt="עמרי בסירה על התעלה עם חתולה על הכתף">
+      <img src="img/omri.jpg" width="600" height="600" loading="lazy" alt="עמרי שותה מקוקוס">
       <div>
         <h2>יש לכם שאלה?</h2>
         <a class="btn wa" href="https://wa.me/972545460080" rel="noopener"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.3z"/><path d="M9 8.5c0 4 2.5 6.5 6.5 6.5l1-1.6-2.4-1.1-.9 1c-1.4-.6-2.2-1.5-2.8-2.8l1-.9L10.3 7.2z"/></svg>כתבו לי בוואטסאפ</a>
