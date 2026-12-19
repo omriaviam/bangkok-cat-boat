@@ -1,5 +1,5 @@
-# שייט עם חתולים בבנגקוק
+# Thailand As Is
 
-## [לפתיחת המדריך ←](https://omriaviam.github.io/bangkok-cat-boat/)
-
-https://omriaviam.github.io/bangkok-cat-boat/
+- [כריסמס בתאילנד 2026](https://omriaviam.github.io/bangkok-cat-boat/guides/christmas-2026/)
+- [שייט עם חתולים בבנגקוק](https://omriaviam.github.io/bangkok-cat-boat/)
+- [כללי העבודה למדריכים](GUIDELINES.md)

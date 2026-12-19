@@ -1,0 +1,292 @@
+/* G-final on a white canvas. The destination switcher occupies the second row. */
+:root{--city:#214b40;--berry:#a72e3a;--gold:#d49b39;--space:clamp(44px,5vw,80px);scroll-padding-top:152px}
+body{padding-top:76px}
+body:not([data-city=""]){padding-top:134px}
+button{border:none;background:none;cursor:pointer;padding:0}
+button:active,a:active{opacity:.86}
+.hd{color:var(--ink);background:white;box-shadow:0 1px 0 var(--line)}
+.hd .logo .r,.hd.scrolled .logo .r{color:#ac2439}
+.hd:after{content:"";position:absolute;inset:auto 0 0;height:3px;background:repeating-linear-gradient(120deg,#b31e36 0 8px,#fff 8px 13px,#b31e36 13px 15px,#fff 15px 21px)}
+.btn,.months button[aria-pressed=true]{background:#a82036;border-color:#a82036}
+.btn:hover{background:#821728}
+.nav a:hover{border-color:var(--berry)}
+.destinations a[aria-current],.destinations .choose{background:#a82036;color:white}
+.destinations a[aria-current]{text-decoration:underline;text-underline-offset:5px}
+.destinations a:not([aria-current]):hover{background:#f7e7e4}
+.notice:empty{display:none}
+.group h2,.onward h2{display:flex;align-items:center;gap:22px}
+.group h2:after,.onward h2:after{content:"";flex:1;height:7px;background:linear-gradient(90deg,transparent,#c9aa72) left center/100% 1px no-repeat,radial-gradient(circle,#ac2439 3px,transparent 3.5px) right center/8px 8px no-repeat}
+.tip{background:#faf7f0;border-radius:8px;padding:10px 14px}
+[data-city="bangkok"] .extra .tip{background:#ffffff12}
+#event-08 .pair{grid-template-columns:1.45fr 1fr}
+#event-08 .pair figure+figure .photo{aspect-ratio:1}
+#event-08 .pair figure:first-child .photo{aspect-ratio:4/5}
+#event-18 .actions{gap:8px}
+#event-18 .btn{padding-inline:14px}
+#event-18 .map{flex-basis:100%}
+#event-18 .actions .btn{flex:auto;justify-content:center}
+#event-18 .actions .btn,#event-18 .actions .map{line-height:1.3}
+
+.hd .logo,.nav a,.ft a{min-height:44px}
+.hd .logo{align-items:center}
+.nav a{min-width:44px;display:flex;align-items:center}
+.ft-mid li a,.ft-bot a{min-width:44px;display:inline-flex;align-items:center}
+.ft-bot{align-items:center}
+.ft .two li{break-inside:avoid}
+.ft{margin-top:clamp(100px,11vw,160px)}
+.destinations{background:#fffaf6;position:fixed;inset:76px 0 auto;z-index:20;border-top:1px solid var(--line);border-bottom:1px solid #eadacb}
+.destinations .wrap,#cities,.actions,.share,.map,.choose,.line,.place,.months{display:flex;align-items:center;gap:12px}
+.destinations .wrap{min-height:56px}
+.destinations a,.choose,.share,.map{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;min-height:48px;font:500 16px/1.25 var(--font-head);gap:8px}
+.destinations a,.choose{padding-inline:16px;border-radius:12px}
+.destinations .all{color:#23493e;padding-inline-start:0}
+.destinations .share{margin-inline-start:auto}
+.choose{display:none}
+.share{min-width:44px;color:var(--slate-ink)}
+.share:hover,.map:hover{text-decoration:underline}
+.cover{display:grid;grid-template-columns:minmax(0, .85fr) minmax(0,1.15fr);align-items:center;gap:clamp(32px,5vw,80px);padding-block:var(--space) 0}
+.cover.plain{display:block}
+.cover .sprig{width:140px;display:block;margin-block-end:16px}
+.cover h1{font-size:clamp(48px,5.4vw,78px);line-height:1.07;text-wrap:balance;color:var(--city)}
+.cover h1 bdi{color:var(--berry)}
+.cover .question{font:400 clamp(24px,2vw,30px)/1.4 var(--font-hand);color:var(--berry);margin-top:16px}
+.cover .lede{max-width:37ch;text-wrap:pretty}
+.actions{margin-top:24px;flex-wrap:wrap;gap:12px 16px}
+.intro .actions{gap:24px}
+figure{margin:0}
+.photo{display:block;position:relative;width:100%;overflow:hidden;border-radius:14px;background:var(--stone)}
+.photo img,.ticket-img img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease}
+.photo span{display:grid;place-items:center;position:absolute;left:12px;bottom:12px;width:36px;height:36px;border-radius:50%;background:#181716ae;color:white}
+@media(hover:hover){.photo:hover img,.tk:hover img{transform:scale(1.035)}}
+figcaption{font:400 13px/1.5 var(--font-round);color:var(--muted);padding-top:6px}
+figcaption a{display:inline-flex;min-height:44px;align-items:center}
+.cover-image{display:flex;align-items:center;gap:12px}
+.cover-image figure{flex:1}
+.cover-image .photo{aspect-ratio:3/2;border-radius:18px}
+[data-city="samui"] .cover-image .photo{aspect-ratio:16/9}
+[data-city="samui"] .cover-image .photo img{object-fit:contain}
+[data-city="chiang-mai"] .cover-image{padding-bottom:12px;background:repeating-linear-gradient(45deg,#fff 0 3px,#e4d9bc 3px 5px,#fff 5px 7px,#acb9a8 7px 8px) 0 100% / 100% 6px no-repeat}
+[data-city="pattaya"] .main{background:#f2faff}
+#event-10 .pictures .undated .photo,#event-09 .photo{aspect-ratio:4/5;max-height:540px;width:auto;max-width:100%;margin:auto}
+#event-01 .photo{aspect-ratio:16/9}
+#event-11 .photo{max-width:340px;margin:auto}
+#event-17 .photo,#event-32 .photo,#event-33 .photo,#event-23 .photo{aspect-ratio:auto}
+#event-17 img,#event-32 img,#event-33 img,#event-23 img{height:auto;object-fit:contain}
+#event-28 img{object-position:50% 44%!important}
+#event-08 .place{margin-bottom:8px}
+.group .rows:has(article:only-child){grid-template-columns:1fr}
+.party .rows article:only-child{display:grid;grid-template-columns:1fr 1.4fr;align-items:center;gap:32px}
+@media(max-width:760px){.party .rows article:only-child{grid-template-columns:1fr;gap:16px}}
+body:not([data-city=""]) h1{font-size:clamp(40px,4.6vw,68px);line-height:1.12}
+.kicker{font-size:18px;color:var(--berry)}
+[data-city="bangkok"] .cover-image figure:first-child{flex:1.45}
+[data-city="bangkok"] .cover-image .photo{aspect-ratio:4/5}
+[data-city="bangkok"] .cover-image figure+figure{margin-top:48px}
+[data-city="chiang-mai"] .cover-image .photo{aspect-ratio:3/2}
+[data-city="phuket"] .cover-image .photo{aspect-ratio:16/9}
+
+.onward{padding-block:var(--space) 0}
+h2{font-size:clamp(32px,3.3vw,46px)}
+.tickets{gap:28px;margin-top:30px}
+body[data-city=""] .tickets{grid-template-columns:repeat(6,minmax(0,1fr))}
+body[data-city=""] .tk{grid-column:span 2}
+body[data-city=""] .tk:nth-child(n+4){grid-column:span 3}
+.tk{--ribbon:#ae2237;grid-template-columns:1fr;overflow:hidden;border:1px solid #d9c7a5;background:#fffefa;box-shadow:0 5px 16px #4d36200d}
+.tk:is([data-destination="chiang-mai"],[data-destination="samui"]){--ribbon:#12604e}
+.ticket-img{overflow:hidden;height:clamp(190px,17vw,246px)}
+.ticket-info{position:relative;display:flex;align-items:center;gap:16px;padding:22px 24px 24px 94px;border-top:8px solid var(--ribbon)}
+.ticket-info:before{content:"";position:absolute;inset:-5px 0 auto;height:1px;background:#ffe6a9}
+.ticket-info h3{font-size:clamp(30px,2.6vw,38px);color:var(--city)}
+.ticket-info p{color:#58504c;margin-top:4px;font:400 16px/1.5 var(--font-round)}
+.ticket-info .ico{color:var(--ribbon);width:26px;height:26px}
+.ribbon{position:absolute;left:46px;top:-31px;width:12px;height:calc(100% + 32px);color:var(--ribbon);background:currentColor;border-inline:1px solid #efcb87}
+.ribbon:before{content:"";position:absolute;inset:-260px -1px 0;background:inherit;border-inline:inherit}
+.bow{position:absolute;width:76px;max-width:none;left:50%;top:6px;transform:translateX(-50%) rotate(-7deg);filter:drop-shadow(0 2px 2px #45200e40)}
+.parties-link{text-align:center;margin-top:40px}
+.parties-link a{line-height:1.45}
+@media(max-width:1100px){
+ body[data-city=""] .tickets{grid-template-columns:repeat(2,minmax(0,1fr))}
+ body[data-city=""] .tk,body[data-city=""] .tk:nth-child(n+4){grid-column:auto}
+ body[data-city=""] .tk:last-child{grid-column:1/-1}
+}
+#filters{display:flex;align-items:center;gap:12px 28px;flex-wrap:wrap;padding-block:36px 28px;border-bottom:1px solid var(--line);outline:none}
+#filters h2{font-size:26px}
+.months{gap:8px;flex-wrap:wrap}
+.months button{padding-inline:18px;min-height:46px;font-size:16px}
+.notice{margin-inline-start:auto;color:var(--muted);font-size:15px}
+.group{padding-block:var(--space)}
+.group h2{color:var(--city);margin-bottom:36px;text-wrap:balance}
+.rows{display:grid;gap:clamp(44px,6vw,84px)}
+article{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:clamp(32px,5vw,72px)}
+article:nth-child(odd) .pictures{order:2}
+article:target .copy{border-inline-start:4px solid var(--gold);padding-inline-start:18px}
+article:focus:not(:focus-visible){outline:none}
+article.text-only{display:block;max-width:720px}
+.pictures .photo{aspect-ratio:3/2}
+.pictures.pair{display:grid;grid-template-columns:1.7fr 1fr;align-items:center;gap:12px}
+.pair .photo{aspect-ratio:4/5}
+.pair figure+figure{margin-top:48px}
+.pictures .poster .photo{aspect-ratio:auto;background:none;border-radius:8px}
+.poster img{height:auto;object-fit:contain;max-height:490px}
+.poster .photo span{position:static;width:100%;height:44px;border-radius:0;background:var(--stone);color:var(--ink);display:flex;gap:8px;justify-content:center;font:500 15px var(--font-head)}
+.poster .photo span:after{content:"להגדלת הכרזה"}
+.poster button:hover img{transform:none}
+.line{align-items:flex-start;justify-content:space-between}
+.line h3{font:600 clamp(27px,2.6vw,38px)/1.1 var(--font-head);text-align:right;text-wrap:balance;overflow-wrap:anywhere}
+.line .share{flex:none;background:var(--stone);border-radius:50%;min-height:44px}
+.place{gap:6px;color:var(--berry);font:500 16px/1.5 var(--font-body);margin:8px 0 16px}
+.copy{overflow-wrap:anywhere}
+.copy dl{display:grid;grid-template-columns:auto 1fr;gap:8px 20px;margin-block:16px;padding-block:16px;border-block:1px dashed #b5afa6;font-size:16px;line-height:1.55}
+dt{font:600 18px/1.4 var(--font-head);color:var(--city)}
+dd{margin:0}
+.tip{font:400 16px/1.6 var(--font-round);color:#534c45;border-inline-start:3px solid var(--gold);padding-inline-start:12px}
+.copy .actions{gap:12px}
+.map{border-radius:999px;border:1px solid var(--slate);color:var(--slate-ink);padding-inline:20px}
+.extra{background:var(--stone)}
+[data-city="bangkok"] .extra{background:var(--city);color:#fff}
+[data-city="bangkok"] .extra :is(h2,dt,.tip,.place,figcaption,.map){color:#fff;border-color:var(--gold)}
+[data-city="bangkok"] .extra .btn{background:#fff;color:var(--city)}
+[data-city="phuket"] .main article:not(:first-child){padding:32px;background:#eff8fc;border-radius:18px}
+[data-city="chiang-mai"] .main article:nth-child(2) .photo{aspect-ratio:1/1}
+[data-city="pattaya"] .party{background:#fff5f7}
+[data-city="pattaya"] .main .photo{aspect-ratio:3/2}
+.party{border-top:1px solid var(--line)}
+.party .rows{grid-template-columns:repeat(3,1fr);gap:52px 32px;align-items:start}
+.party article{display:flex;flex-direction:column;gap:16px;align-items:stretch;height:100%}
+.party article .pictures{order:0}
+.party .photo{aspect-ratio:3/2}
+.party .poster .photo{background:var(--stone)}
+.party .poster img{height:clamp(230px,20vw,320px);object-fit:contain}
+.party .pair{grid-template-columns:1fr 1fr;gap:8px}
+.party .pair figure{margin:0}
+.party .pair .poster img{height:auto}
+.party .copy{display:flex;flex-direction:column;flex:1;font-size:16px;line-height:1.6}
+.party .line h3{font-size:25px}
+.party .tip{margin-bottom:20px}
+.party .copy .actions{margin-top:auto}
+
+.empty{padding-block:48px}
+dialog{background:#151719;padding:0;color:white;max-width:96vw;max-height:96dvh;border:none;border-radius:12px;text-align:center}
+dialog::backdrop{background:#0b1116db}
+dialog img{max-width:94vw;max-height:77dvh;width:auto;height:auto;object-fit:contain;margin:auto}
+dialog p{padding:6px 14px;font-size:14px}
+dialog a{display:inline-flex;align-items:center;min-height:44px}
+.close{display:grid;place-items:center;width:48px;height:48px}
+body:has(dialog[open]){overflow:hidden}
+.toast:not(:empty){position:fixed;inset:auto 50% 24px auto;transform:translateX(50%);background:var(--ink);color:white;padding:10px 20px;z-index:50;border-radius:8px}
+@media(max-width:1000px){
+ .party .rows{grid-template-columns:repeat(2,1fr)}
+ .destinations a{padding-inline:10px}
+ #cities{gap:4px}
+ .notice{margin-inline-start:0}
+}
+@media(max-width:820px){
+ .hd .wrap{min-height:64px}
+ .hd .nav{inset-block-start:64px}
+ body{padding-top:64px}
+ body:not([data-city=""]){padding-top:122px}
+ .destinations{top:64px}
+ #cities{display:none}
+ .choose{display:flex;min-height:48px}
+ #cities.expanded{display:grid;position:absolute;inset:100% 0 auto;background:white;padding:12px 20px 20px;box-shadow:0 12px 20px #281b151c;max-height:calc(100dvh - 128px);overflow:auto}
+ #cities a{justify-content:start}
+ .menu{padding:10px}
+ .hd .nav{overflow:auto;max-height:calc(100dvh - 64px)}
+ .cover{gap:24px}
+ .destinations .wrap{gap:6px}
+ :root{scroll-padding-top:132px}
+}
+@media(max-width:760px){
+ :root{--space:36px}
+ .cover,article{grid-template-columns:1fr}
+ .cover{padding-top:24px}
+ .group h2,.onward h2{gap:14px}
+ .cover .sprig{width:112px;margin-bottom:8px}
+ .cover h1{font-size:clamp(40px,10.8vw,56px)}
+ body:not([data-city=""]) h1{font-size:clamp(35px,8vw,48px)}
+ .cover .question{margin-top:12px;font-size:23px}
+ .kicker{margin-bottom:8px;font-size:16px}
+ .lede{margin-top:12px;line-height:1.55}
+ .intro .actions{margin-top:16px;gap:16px}
+ .btn,.map{padding-inline:16px}
+ .cover-image .photo{aspect-ratio:3/2}
+ [data-city="bangkok"] .cover-image figure+figure{margin-top:24px}
+ .tickets,body[data-city=""] .tickets{grid-template-columns:1fr;gap:24px;margin-top:22px}
+ .ticket-img{height:clamp(175px,50vw,250px)}
+ .ticket-info{padding:17px 16px 18px 72px;gap:8px}
+ .ticket-info p{font-size:15px}
+ .ticket-info .ico{width:20px;height:20px}
+ .ribbon{left:32px}
+ .bow{width:62px;top:9px}
+ .months{gap:6px}
+ .months button{padding-inline:10px;min-width:44px;font-size:15px}
+ .group h2{margin-bottom:24px;font-size:30px}
+ article{gap:16px}
+ article:nth-child(odd) .pictures{order:0}
+ .main .rows{gap:40px}
+ .line h3{font-size:28px}
+ .place{margin-top:4px;font-size:15px}
+ [data-city="phuket"] .main article:not(:first-child){padding:16px}
+ .party .rows{grid-template-columns:1fr;gap:40px}
+ .party article{gap:12px}
+ .party .poster img{height:auto;max-height:380px}
+ .party .pair .poster img{max-height:240px}
+ .ft .brand{flex-wrap:wrap}
+ .ft-mid{gap:20px}
+ .follow{flex-wrap:wrap}
+ .ft-mid li a{font-size:16px}
+ #filters{padding-block:24px}
+ .copy .actions{gap:8px}
+ .copy .map,.copy .btn{padding-inline:14px}
+}
+@media(max-width:389px){
+ .wrap{width:calc(100% - 32px)}
+ .months button{padding-inline:7px;font-size:14px}
+ .choose{padding-inline:8px}
+ .destinations .all{padding-inline-end:6px}
+ .copy .map,.copy .btn{padding-inline:10px;gap:6px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+
+#event-06 .photo{aspect-ratio:4/5;max-width:420px;margin-inline:auto}
+#event-02 .photo{aspect-ratio:3/2}
+#event-02 img{object-position:62% 43%}
+#event-09 .photo{width:min(100%,430px)}
+#event-13 .pair{display:flex;align-items:center;gap:12px;max-width:552px;margin:auto}
+#event-13 .pair figure{width:60%;flex:1.25}
+#event-13 .pair figure+figure{flex:1;margin:40px 0 0}
+#event-13 .pair .photo{aspect-ratio:4/5}
+#event-13 .pair figure:first-child img{object-position:28% 50%!important}
+[data-city="pattaya"] .cover-image .photo{aspect-ratio:16/10}
+[data-city="samui"] .cover-image .photo{aspect-ratio:1600/901}
+[data-city="samui"] .cover-image img{transform:none}
+@media(max-width:760px){#event-13 .pair{display:block}#event-13 .pair figure{width:100%}#event-13 .pair figure+figure{display:none}#event-13 .pair .photo{aspect-ratio:3/2}}
+
+@media(min-width:1001px){
+ [data-city="samui"] .cover{display:block;padding-top:52px}
+ [data-city="samui"] .intro{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:8px 56px;margin-bottom:36px}
+ [data-city="samui"] .intro .sprig{grid-column:1;grid-row:1;margin-bottom:0}
+ [data-city="samui"] .kicker{grid-column:1;grid-row:2;margin:0}
+ [data-city="samui"] h1{grid-column:1;grid-row:3}
+ [data-city="samui"] .lede{grid-column:2;grid-row:1/3;align-self:end;margin:0}
+ [data-city="samui"] .intro .actions{grid-column:2;grid-row:3;margin-top:4px}
+ .party .rows:not(:has(article:nth-child(3))){grid-template-columns:1fr 1fr}
+ .party .rows:has(article:only-child){grid-template-columns:1fr}
+ .party article:not(:only-child) .pictures{min-height:clamp(285px,24vw,366px)}
+ .party .rows:has(article:nth-child(3)) .pictures:not(.pair){display:flex;align-items:center}
+ .party .rows:has(article:nth-child(3)) figure{width:100%}
+ .party .rows:has(article:nth-child(3)) .pair{align-content:center}
+}
+#event-16 img{object-position:50% 49%!important}
+#event-32 .photo{max-width:330px;margin:auto}
+#event-18 .photo span:after{font-size:14px}
+#event-03 .photo span:after{font-size:14px}
+#event-03 .poster .photo span,#event-18 .poster .photo span{height:auto;min-height:44px;gap:4px}
+:focus-visible{outline-width:3px}
+@media(max-height:480px){
+ .hd{position:absolute}
+ .destinations{position:sticky;top:0}
+ body:not([data-city=""]){padding-top:64px}
+ :root{scroll-padding-top:68px}
+}
+.sleigh{width:clamp(90px,12vw,155px);flex:none;transform:rotate(-6deg)}
